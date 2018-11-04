@@ -18,9 +18,7 @@ $init = new Nerbiz\Wordclass\Init();
 $init->setPrefix('xx');
 
 // Using the Factory
-use Nerbiz\Wordclass\Factory as Wordclass;
-
-Wordclass::make('Init')->setPrefix('xx');
+Factory::make('Init')->setPrefix('xx');
 ```
 
 ## Fluent interface
@@ -28,9 +26,7 @@ Wordclass::make('Init')->setPrefix('xx');
 All methods, except getters, return the instance itself, so you can use fluent calls, like the following:
 
 ```php
-use Nerbiz\Wordclass\Factory as Wordclass;
-
-Wordclass::make('Assets')
+Factory::make('Assets')
     ->jQueryVersion('3.3.1')
     ->addThemeCss(['theme' => 'dist/theme.css'])
     ->addThemeJs(['theme' => 'dist/theme.js']);
