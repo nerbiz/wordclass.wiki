@@ -9,8 +9,10 @@ Wordpress supports redirecting a user after a successful login, but the `roleRed
 Factory::make('Admin')->roleRedirects([
     // To an explicit URL
     'author' => 'https://example.com/logged-in/author',
+
     // To a URL relative to the home URL
     'editor' => 'logged-in/editor',
+
     // A wildcard/fallback to redirect any user to
     '*'      => 'logged-in/any-role',
 ]);
