@@ -4,7 +4,7 @@
 ## Add CSS or JavaScript files
 
 There are several methods for adding assets, to either your theme, admin pages or the login page.  
-The short way is to add handle:URI pairs, but instead of providing just the URI, the usual Wordpress options are supported.
+The short way is to add handle:URI pairs, but instead of providing just the URI, the usual Wordpress options are also supported.
 
 ```php
 Factory::make('Assets')
