@@ -9,3 +9,5 @@
 [Admin](https://github.com/nerbiz/wordclass/wiki/Admin)
 
 [Assets](https://github.com/nerbiz/wordclass/wiki/Assets)
+
+[Editor](https://github.com/nerbiz/wordclass/wiki/Editor)
