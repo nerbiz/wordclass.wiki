@@ -5,9 +5,7 @@
 Deciding which prefix you want to use should be the first thing you do, because it is used in many places. The default is 'nw' (for Nerbiz\Wordclass), because 'wc' (for Wordclass) is ambiguous with WooCommerce. A hyphen or underscore is added where needed, so you don't have to include it in the prefix.
 
 ```php
-use Nerbiz\Wordclass\Factory as Wordclass;
-
-Wordclass::make('Init')->setPrefix('xx');
+Factory::make('Init')->setPrefix('xx');
 ```
 
 ## Autoloading your own classes
@@ -17,13 +15,11 @@ There is a 'relative' option, so for example, you have a class 'General' in 'cla
 With the relative option, the autoloader treats the 'classes' directory as your namespace, and without it, it would look for 'classes/YourNamespace/General.php'.
 
 ```php
-use Nerbiz\Wordclass\Factory as Wordclass;
-
 // Set your namespace and the path to it
-Wordclass::make('Init')->autoload('YourNamespace', '/path/to/your/classes');
+Factory::make('Init')->autoload('YourNamespace', '/path/to/your/classes');
 
 // Relative variant
-Wordclass::make('Init')->autoload('YourNamespace', '/path/to/your/classes', true);
+Factory::make('Init')->autoload('YourNamespace', '/path/to/your/classes', true);
 ```
 
 ## Defining some useful constants
@@ -38,7 +34,5 @@ Wordclass::make('Init')->autoload('YourNamespace', '/path/to/your/classes', true
 * `NW_STYLESHEET_URI`: the URI of your stylesheet directory, useful for child themes.
 
 ```php
-use Nerbiz\Wordclass\Factory as Wordclass;
-
-Wordclass::make('Init')->defineConstants();
+Factory::make('Init')->defineConstants();
 ```
