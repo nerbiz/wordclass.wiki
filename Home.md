@@ -1,1 +1,1 @@
-Welcome to the wordclass wiki!
+This is the wiki page for Wordclass, full documentation is accessible through the menu in the sidebar.
