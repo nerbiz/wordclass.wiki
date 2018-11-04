@@ -5,3 +5,5 @@
 [Getting started](https://github.com/nerbiz/wordclass/wiki/Getting-started)
 
 ## Features
+
+[Admin](https://github.com/nerbiz/wordclass/wiki/Admin)
