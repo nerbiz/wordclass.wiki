@@ -18,7 +18,8 @@ Factory::make('Editor')->forceAdvanced(true);
 ### Adding
 
 ```php
-// If only the name of the button is provided, it will be added at the end of the first toolbar
+// If only the name of the button is provided,
+// it will be added at the end of the first toolbar
 Factory::make('Editor')->addButton('bold');
 
 // A button can be added after another, if the name of it is provided
