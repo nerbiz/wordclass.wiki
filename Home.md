@@ -1,1 +1,1 @@
-This is the wiki page for Wordclass, full documentation is accessible through the menu in the sidebar.
+This is the wiki page for Wordclass, documentation is available in the sidebar.
