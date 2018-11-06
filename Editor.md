@@ -78,3 +78,24 @@ Factory::make('Editor')->addPlugin('table', 'italic');
 // The button can be added after another button on another toolbar (2, 3 or 4)
 Factory::make('Editor')->addPlugin('table', 'indent', 2);
 ```
+
+## Adding a shortcodes dropdown
+
+How Shortcode objects are created is explained on [the Shortcode wiki page](https://github.com/nerbiz/wordclass/wiki/Shortcode).  
+You can add shortcodes to a dropdown menu in a TinyMCE toolbar with `addShortcodesDropdown()`, so you can interactively add it to your post content using a modal dialog.
+
+```php
+$shortcodeOne = Factory::make('Shortcode')->setTag(... // And so on
+$shortcodeTwo = Factory::make('Shortcode')->setTag(... // And so on
+
+// Add the shortcodes dropdown menu to the editor
+Factory::make('Editor')->addShortcodesDropdown([
+    $shortcodeOne,
+    $shortcodeTwo,
+]);
+
+// Like adjusting the buttons, this method also supports optionally placing the dropdown
+// after another button, in another toolbar (2, 3 or 4)
+Factory::make('Editor')->addShortcodesDropdown([...], 'italic');
+Factory::make('Editor')->addShortcodesDropdown([...], 'indent', 2);
+```
