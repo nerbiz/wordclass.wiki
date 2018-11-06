@@ -1,3 +1,3 @@
 # Wordclass
 
-Documentation is available in the menu to the side.
+Documentation is available in the side menu.
