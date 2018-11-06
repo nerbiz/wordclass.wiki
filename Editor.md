@@ -25,7 +25,8 @@ Factory::make('Editor')->addButton('bold');
 // The button can be added after another, if the name of it is provided
 Factory::make('Editor')->addButton('bold', 'italic');
 
-// The button can also be added to other toolbars (2, 3 or 4), optionally after another
+// The button can also be added to other toolbars (2, 3 or 4),
+// optionally after another
 Factory::make('Editor')->addButton('bold', null, 2);
 Factory::make('Editor')->addButton('bold', 'indent', 2);
 ```
