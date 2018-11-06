@@ -10,7 +10,7 @@ composer require nerbiz/wordclass
 
 ## Usage
 
-It is possible to manually create Wordclass objects, but a Factory is included in this package as well.
+It is possible to manually create Wordclass objects, but a Factory is included in this package as well, which will probably require less code, at least in the case of `use` statements.
 
 ```php
 // Manual
