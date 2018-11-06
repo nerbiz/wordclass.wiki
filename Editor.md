@@ -15,6 +15,8 @@ Factory::make('Editor')->forceAdvanced(true);
 
 ## Adding, removing, replacing or moving buttons
 
+With the below methods, a button can be added after another, if the name of it is provided, but if you would like to add it as the first button of the toolbar, type 'first' instead of the other button name.
+
 ### Adding
 
 ```php
@@ -60,4 +62,19 @@ Factory::make('Editor')->moveButton('bold', 'italic');
 
 // Move a button across toolbars, in this case from toolbar 1 to 3
 Factory::make('Editor')->moveButton('bold', null, 1, 3);
+```
+
+## Adding a plugin
+
+Some functionality of TinyMCE is only available with plugins, like the 'table' button. You can add it with the `addPlugin()` method. If you would like to add the button as the first button of the toolbar, type 'first' instead of the other button name.
+
+```php
+// Add the 'table' button to the first toolbar, at the end
+Factory::make('Editor')->addPlugin('table');
+
+// The button can be added after another button
+Factory::make('Editor')->addPlugin('table', 'italic');
+
+// The button can be added after another button on another toolbar (2, 3 or 4)
+Factory::make('Editor')->addPlugin('table', 'indent', 2);
 ```
