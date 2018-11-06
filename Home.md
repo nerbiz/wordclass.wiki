@@ -1,1 +1,0 @@
-This is the wiki page for Wordclass, documentation is available in the sidebar.
