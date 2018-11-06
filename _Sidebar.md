@@ -1,6 +1,6 @@
 ## Basics
 
-[Installation and usage](https://github.com/nerbiz/wordclass/wiki/Installation-and-usage)
+[Installation and usage](https://github.com/nerbiz/wordclass/wiki/Home)
 
 [Getting started](https://github.com/nerbiz/wordclass/wiki/Getting-started)
 
