@@ -94,8 +94,8 @@ Factory::make('Editor')->addShortcodesDropdown([
     $shortcodeTwo,
 ]);
 
-// Like adjusting the buttons, this method also supports optionally placing the dropdown
-// after another button, in another toolbar (2, 3 or 4)
+// Like adjusting the buttons, this method also supports optionally placing
+// the dropdown after another button, in another toolbar (2, 3 or 4)
 Factory::make('Editor')->addShortcodesDropdown([...], 'italic');
 Factory::make('Editor')->addShortcodesDropdown([...], 'indent', 2);
 ```
