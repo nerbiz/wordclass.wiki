@@ -32,3 +32,11 @@ $admin->footerText('<em>Custom footer text.</em>', 'before');
 // Placed after the existing text
 $admin->footerText('<em>Custom footer text.</em>', 'after');
 ```
+
+## Moving the admin bar
+
+The admin bar is shown at the top of the screen by default. This can be troublesome with fixed headers, for instance. To move the admin bar to the bottom, call the `addMoveAdminBarButton()` method. The location of the admin bar is stored in localStorage, so it stays in place when navigating the website.
+
+```php
+$admin->addMoveAdminBarButton();
+```
