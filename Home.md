@@ -14,6 +14,6 @@ All methods, except getters, return the instance itself, so you can use fluent c
 
 ```php
 (new Assets())->jQueryVersion('3.3.1')
-    ->addThemeCss(['theme' => 'dist/theme.css'])
-    ->addThemeJs(['theme' => 'dist/theme.js']);
+    ->addThemeCss('theme', 'dist/theme.css')
+    ->addThemeJs('theme', 'dist/theme.js');
 ```
