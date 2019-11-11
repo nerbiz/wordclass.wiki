@@ -1,5 +1,3 @@
-# Editor
-
 This class is for adjusting the TinyMCE editor.
 
 ```php
