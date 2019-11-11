@@ -1,6 +1,6 @@
 # Admin
 
-```
+```php
 // Used in the examples below
 $admin = new \Nerbiz\Wordclass\Admin();
 ```
