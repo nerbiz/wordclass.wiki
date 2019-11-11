@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Setting the global prefix
 
 Deciding which prefix you want to use should be the first thing you do, because it is used in many places. The default is 'nw' (for Nerbiz\Wordclass), because 'wc' (for Wordclass) is ambiguous with WooCommerce. A hyphen or underscore is added where needed, so you don't have to include it in the prefix.
