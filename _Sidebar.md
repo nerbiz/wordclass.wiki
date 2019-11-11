@@ -10,6 +10,8 @@
 
 [Assets](https://github.com/nerbiz/wordclass/wiki/Assets)
 
+[Crypto](https://github.com/nerbiz/wordclass/wiki/Crypto)
+
 [Editor](https://github.com/nerbiz/wordclass/wiki/Editor)
 
 [Fixes](https://github.com/nerbiz/wordclass/wiki/Fixes)
