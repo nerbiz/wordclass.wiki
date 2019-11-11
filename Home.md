@@ -13,7 +13,7 @@ composer require nerbiz/wordclass
 All methods, except getters, return the instance itself, so you can use fluent calls, like the following:
 
 ```php
-(new Assets())->jQueryVersion('3.3.1')
+(new \Nerbiz\Wordclass\Assets())->jQueryVersion('3.3.1')
     ->addThemeCss('theme', 'dist/theme.css')
     ->addThemeJs('theme', 'dist/theme.js');
 ```
