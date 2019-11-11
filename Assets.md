@@ -1,5 +1,9 @@
 # Assets
-```Nerbiz\Wordclass\Assets```
+
+```php
+// Used in the examples below
+$assets = new \Nerbiz\Wordclass\Assets();
+```
 
 ## Add CSS or JavaScript files
 
@@ -7,51 +11,48 @@ There are several methods for adding assets, to either your theme, admin pages o
 The short way is to add handle:URI pairs, but instead of providing just the URI, the usual Wordpress options are also supported.
 
 ```php
-Factory::make('Assets')
-    ->addThemeCss([
-        // Short way
-        'theme'   => 'dist/theme.css',
-        // More elaborate way
-        'another' => [
-            'uri'   => 'dist/another.css',
-            'deps'  => [],
-            'ver'   => false,
-            'media' => 'all',
-        ],
-    ])
-    ->addThemeJs([
-        'theme'   => 'dist/theme.js',
-        'another' => [
-            'uri'    => 'dist/another.css',
-            'deps'   => [],
-            'ver'    => false,
-            // This is the only different thing from CSS
-            'footer' => true,
-        ],
-    ]);
+// Short way
+$assets->addThemeCss('theme', 'dist/theme.css');
 
-    /*
-    Add to admin pages:
-    ->addAdminCss()
-    ->addAdminJs()
+// More elaborate way
+$assets->addThemeCss('another', [
+    'uri'   => 'dist/another.css',
+    'deps'  => [],
+    'ver'   => false,
+    'media' => 'all',
+]);
 
-    Add to the login page:
-    ->addLoginCss()
-    ->addLoginJs()
-    */
+$assets->addThemeJs('theme', 'dist/theme.js');
+$assets->addThemeJs('another', [
+    'uri'    => 'dist/another.css',
+    'deps'   => [],
+    'ver'    => false,
+    // This is the only different thing from CSS
+    'footer' => true,
+]);
+
+
+// Add to admin pages
+$assets->addAdminCss(...);
+$assets->addAdminJs(...);
+
+// Add to the login page
+$assets->addLoginCss(...);
+$assets->addLoginJs(...);
 ```
 
 ## Set / replace jQuery
 
-By default, you can include jQuery with the 'jquery' handle provided by Wordpress: `wp_enqueue_script('jquery');`. At the time of this writing, the version used by Wordpress is 1.12.4, and the most recent is 3.3.1.  
+By default, you can include jQuery with the 'jquery' handle provided by Wordpress: `wp_enqueue_script('jquery');`. At the time of this writing, the version used by Wordpress is 1.12.4, and the most recent is 3.4.1.  
 If you would like to decide which version to include, and/or replacing the version that is included already, you can use `jQueryVersion()`. It deregisters the 'jquery' handle, and replaces it with a custom one.
 
 This is for the front-end only, the jQuery version in wp-admin is unchanged.
 
 ```php
-// To remove jQuery
-Factory::make('Assets')->removeJquery();
+// Remove jQuery
+$assets->removeJquery();
 
-// To set / replace the jQuery version
-Factory::make('Assets')->jQueryVersion('3.3.1');
+// Replace the jQuery version
+// This implicitly calls removeJquery()
+$assets->jQueryVersion('3.3.1');
 ```
