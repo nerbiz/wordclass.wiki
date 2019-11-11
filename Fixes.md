@@ -1,5 +1,3 @@
-# Fixes
-
 This class aims to solve some problems or weird errors, without having to spend hours searching for a solution.
 
 ```php
