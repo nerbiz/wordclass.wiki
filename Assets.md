@@ -1,5 +1,3 @@
-# Assets
-
 ```php
 // Used in the examples below
 $assets = new \Nerbiz\Wordclass\Assets();
