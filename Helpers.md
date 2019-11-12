@@ -7,9 +7,9 @@ General helpers, to make frequent complicated calls easier.
 ## Get an image as URL, array or <img> element
 
 The `getImage()` method has 3 parameters for getting an image value:
-* int $imageId: the ID of the image
-* string $sizeName: the name of the image size (default 'large')
-* string $returnType: decide what type to return (default 'url')
+* `int $imageId`: the ID of the image
+* `string $sizeName`: the name of the image size (default 'large')
+* `string $returnType`: decide what type to return (default 'url')
   * 'url' calls `wp_get_attachment_image_url()` internally
   * 'array' calls `wp_get_attachment_image_src()` internally
   * 'html' calls `wp_get_attachment_image()` internally
