@@ -62,7 +62,7 @@ $init->autoload('YourNamespace', '/path/to/your/classes', true);
 
 ## Defining some useful constants
 
-`Init` can set some constants, if you need them. They use a prefix, so be sure to decide on that before calling this method. This will set the following constants:
+`Init` can set some constants, if you need them. They use a prefix, so be sure to decide on that before calling this method. This will set the following constants, in this example using the default 'nw' prefix:
 
 * `NW_THEME_PATH`: the full path to your theme directory.
 * `NW_TEMPLATE_PATH`: same as `NW_THEME_PATH`, some people might prefer 'template' over 'theme'.
