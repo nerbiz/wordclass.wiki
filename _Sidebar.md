@@ -15,3 +15,5 @@
 [Editor](https://github.com/nerbiz/wordclass/wiki/Editor)
 
 [Fixes](https://github.com/nerbiz/wordclass/wiki/Fixes)
+
+[Helpers](https://github.com/nerbiz/wordclass/wiki/Helpers)
