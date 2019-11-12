@@ -3,9 +3,9 @@
 $init = new \Nerbiz\Wordclass\Init();
 ```
 
-## Set a global prefix
+## Setting a global prefix
 
-Many things in Wordclass use a prefix, like in option names or post type names. This is to prevent conflicts with existing Wordpress values, or plugins for example.
+Many things in Wordclass use a prefix, like in option names or post type names. This is to prevent conflicts with existing Wordpress values, or plugins for example. The default prefix is 'nw' ('Nerbiz\Wordclass').
 
 ```php
 // Set the prefix
@@ -16,4 +16,19 @@ Many things in Wordclass use a prefix, like in option names or post type names. 
 
 // Example usage, this will implicitly be registered as 'pre_movie'
 $moviePostType = new \Nerbiz\Wordclass\PostType('movie');
+```
+
+## Setting the vendor path and URI
+
+The default value of the vendor directory path is a 'vendor' directory in your theme directory. Change this value, if the 'vendor' directory is located elsewhere, or has a different name.
+
+```php
+// Set the full path of the vendor directory
+\Nerbiz\Wordclass\Init::setVendorPath('/path/to/vendor/dir/');
+
+// Get the vendor path, optionally with an appended path
+// '/path/to/vendor/dir/'
+\Nerbiz\Wordclass\Init::getVendorPath();
+// '/path/to/vendor/dir/appended/to/dir'
+\Nerbiz\Wordclass\Init::getVendorPath('appended/to/dir');
 ```
