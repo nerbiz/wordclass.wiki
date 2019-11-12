@@ -9,8 +9,11 @@ Many things in Wordclass use a prefix, like in option names or post type names. 
 
 ```php
 // Set the prefix
-\Nerbiz\Wordclass\Init::setPrefix('xx');
+\Nerbiz\Wordclass\Init::setPrefix('pre');
 
 // Get the prefix
 \Nerbiz\Wordclass\Init::getPrefix();
+
+// Example usage, this will implicitly be registered as 'pre_movie'
+$moviePostType = new \Nerbiz\Wordclass\PostType('movie');
 ```
