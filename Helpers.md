@@ -27,7 +27,7 @@ $helpers->getImage(35, 'medium', 'array');
 
 ## Get a featured image
 
-The method `getFeaturedImage()` is almost the same as `getImage()`, and calls `getImage()` internally. The difference is that the first parameter is `int $postId`, instead of `int $imageId`. That is the ID of the post to get the featured image of.
+The `getFeaturedImage()` method is almost the same as `getImage()`, and calls `getImage()` internally. The difference is that the first parameter is `int $postId`, instead of `int $imageId`. That is the ID of the post to get the featured image of.
 
 ```php
 // Get a featured image by post ID, with default options
@@ -42,7 +42,7 @@ $helpers->getFeaturedImage(45, 'medium', 'array');
 
 ## Get an image from an option value
 
-The method `getOptionImage()` is almost the same as `getImage()`, and calls `getImage()` internally. The difference is that the first parameter is `string $optionName`, instead of `int $imageId`. The option name is the name without the default prefix, which will be prepended internally.
+The `getOptionImage()` method is almost the same as `getImage()`, and calls `getImage()` internally. The difference is that the first parameter is `string $optionName`, instead of `int $imageId`. The option name is the name without the default prefix, which will be prepended internally.
 
 ```php
 // Get a featured image by option name, with default options
