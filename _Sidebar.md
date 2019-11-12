@@ -17,3 +17,5 @@
 [Helpers](https://github.com/nerbiz/wordclass/wiki/Helpers)
 
 [Init](https://github.com/nerbiz/wordclass/wiki/Init)
+
+[Mail](https://github.com/nerbiz/wordclass/wiki/Mail)
