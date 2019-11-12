@@ -48,7 +48,7 @@ The vendor URI methods are practically the same, instead they contain the URI of
 
 ## Autoloading your own classes
 
-Init features an autoloader for convenience, so it's easier to use your own classes.  
+`Init` features an autoloader for convenience, so it's easier to use your own classes.  
 There is a 'relative' option, so for example, you have a class 'General' in 'classes/General.php'.  
 With the relative option, the autoloader treats the 'classes' directory as your namespace, and without it, it would look for 'classes/YourNamespace/General.php'.
 
