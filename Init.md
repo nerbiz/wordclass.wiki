@@ -74,3 +74,48 @@ $init->autoload('YourNamespace', '/path/to/your/classes', true);
 ```php
 $init->defineConstants();
 ```
+
+## Loading translations
+
+The default language in Wordclass is English, it features Dutch translations, and maybe more languages in the future. To load translations, call the following method:
+
+```php
+$init->loadTranslations();
+```
+
+## Setting the timezone
+
+Use the `setTimezone()` method to set the timezone. The default value is the value set in the general Wordpress settings.
+
+```php
+// These calls do the same
+$init->setTimezone();
+$init->setTimezone('auto');
+
+// Set an explicit timezone
+$init->setTimezone('Europe/Amsterdam');
+```
+
+## Helper functions
+
+To include some helper functions, call this method:
+
+```php
+$init->includeHelperFunctions();
+```
+
+The functions below are included. They don't add anything new, but are just wrappers for easier access to frequently used features.
+
+```php
+// Wrapper for Helpers::getImage()
+nw_get_image();
+
+// Wrapper for Helpers::getFeaturedImage()
+nw_get_featured_image();
+
+// Wrapper for Helpers::getOptionImage()
+nw_get_option_image();
+
+// Wrapper for Options::get()
+nw_get_option();
+```
