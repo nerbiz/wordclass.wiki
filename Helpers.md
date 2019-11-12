@@ -2,6 +2,7 @@ General helpers, to make frequent complicated calls easier.
 
 ```php
 // Used in the examples below
+$helpers = \Nerbiz\Wordclass\Helpers();
 ```
 
 ## Get an image as URL, array or <img> element
