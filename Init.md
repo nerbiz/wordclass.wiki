@@ -31,4 +31,20 @@ The default value of the vendor directory path is a 'vendor' directory in your t
 \Nerbiz\Wordclass\Init::getVendorPath();
 // '/path/to/vendor/dir/appended/to/dir'
 \Nerbiz\Wordclass\Init::getVendorPath('appended/to/dir');
+
+// Set the full path of the vendor directory
+\Nerbiz\Wordclass\Init::setVendorPath('/path/to/vendor/dir/');
+```
+
+The vendor URI methods are practically the same, instead they contain the URI of the vendor directory. As with the vendor path, the default value of the vendor directory path is a 'vendor' directory in your theme directory.
+
+```php
+// Set the URI of the vendor directory
+\Nerbiz\Wordclass\Init::setVendorPath('https://example.com/wp-content/themes/example/vendor');
+
+// Get the vendor URI, optionally with an appended path
+// 'https://example.com/wp-content/themes/example/vendor'
+\Nerbiz\Wordclass\Init::getVendorPath();
+// 'https://example.com/wp-content/themes/example/vendor/appended/to/dir'
+\Nerbiz\Wordclass\Init::getVendorPath('appended/to/dir');
 ```
