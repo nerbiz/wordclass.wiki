@@ -1,7 +1,5 @@
 Use this class to encrypt and decrypt values, using the 'AES-256-CBC' cipher.
 
-This is also used in [the Mail class](https://github.com/nerbiz/wordclass/wiki/Mail), to store an SMTP password securely.
-
 ```php
 // Example for generating an encryption key, store this somewhere
 $encryptionKey = base64_encode(openssl_random_pseudo_bytes(32));
