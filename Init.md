@@ -37,7 +37,9 @@ The vendor URI methods are practically the same, instead they contain the URI of
 
 ```php
 // Set the URI of the vendor directory
-\Nerbiz\Wordclass\Init::setVendorUri('https://example.com/wp-content/themes/example/vendor');
+\Nerbiz\Wordclass\Init::setVendorUri(
+    'https://example.com/wp-content/themes/example/vendor'
+);
 
 // Get the vendor URI, optionally with an appended path
 // 'https://example.com/wp-content/themes/example/vendor'
