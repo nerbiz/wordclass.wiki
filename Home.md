@@ -17,7 +17,3 @@ All methods, except getters, return the instance itself, so you can use fluent c
     ->addThemeCss('theme', 'dist/theme.css')
     ->addThemeJs('theme', 'dist/theme.js');
 ```
-
-## Getting started
-
-The [Init class](https://github.com/nerbiz/wordclass/wiki/Init) is a good starting point for working with Wordclass.
