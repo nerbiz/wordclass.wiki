@@ -15,7 +15,7 @@ $plugins->setConfig([
 ]);
 ```
 
-Below is the simplest way to require or recommend, just list the names of the plugins you wish to recommend. This assumes that the slugs matches the names (for instance, 'Disable Blog' has the slug 'disable-blog').
+Below is the simplest way to require or recommend plugins, just list the names of the plugins you wish to include. This assumes that the slugs matches the names (for instance, 'Disable Blog' has the slug 'disable-blog').
 
 ```php
 $plugins->attach([
