@@ -11,6 +11,9 @@ $encryptionKey = base64_encode(openssl_random_pseudo_bytes(32));
 
 ```php
 // An encryption key is used for storing the SMTP password securely
-$mail = new \Nerbiz\Wordclass\Mail('62Yvf/E0WB6RU1C2P5XZptpyIdTDleb69FIAO4TB9R4=');
+// Obviously, don't copy-paste this key into your own code
+$mail = new \Nerbiz\Wordclass\Mail(
+    '62Yvf/E0WB6RU1C2P5XZptpyIdTDleb69FIAO4TB9R4='
+);
 $mail->addSmtpSupport();
 ```
