@@ -23,3 +23,5 @@
 [Options](https://github.com/nerbiz/wordclass/wiki/Options)
 
 [Plugins](https://github.com/nerbiz/wordclass/wiki/Plugins)
+
+[Pool](https://github.com/nerbiz/wordclass/wiki/Pool)
