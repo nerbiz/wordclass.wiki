@@ -29,3 +29,5 @@
 [Pool](https://github.com/nerbiz/wordclass/wiki/Pool)
 
 [PostColumnsEditor](https://github.com/nerbiz/wordclass/wiki/PostColumnsEditor)
+
+[PostType](https://github.com/nerbiz/wordclass/wiki/PostType)
