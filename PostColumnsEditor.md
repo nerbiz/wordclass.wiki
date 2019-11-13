@@ -5,11 +5,14 @@ Columns support sorting, and with custom columns, it is likely to also make cust
 ```php
 // Add an order-by method, by providing a name and a callback
 // The callback will only receive a `WP_Query` object
-PostColumnsEditor::addOrderByMethod('meta_start_timestamp', function (WP_Query $query) {
-    // Set the query properties for this order-by method
-    $query->set('orderby', 'meta_value_num');
-    $query->set('meta_key', '_start_timestamp');
-});
+PostColumnsEditor::addOrderByMethod(
+    'meta_start_timestamp',
+    function (WP_Query $query) {
+        // Set the query properties for this order-by method
+        $query->set('orderby', 'meta_value_num');
+        $query->set('meta_key', '_start_timestamp');
+    }
+);
 ```
 
 In order to add a column, you first need to create a `PostColumn` instance:
