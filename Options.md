@@ -7,12 +7,12 @@ The `get()` method returns `null`, if the option doesn't exist or is empty.
 
 $options = new \Nerbiz\Wordclass\Options();
 
-// Get the 'pre_company_address' option value
+// Get the 'pre_company_street' option value
 $options->get('company_street');
 
-// Store a value in 'pre_company_address' the option
+// Store a value in 'pre_company_street' the option
 $options->set('company_street', 'Streetname 25');
 
-// Delete the 'pre_company_address' option
+// Delete the 'pre_company_street' option
 $options->delete('company_street');
 ```
