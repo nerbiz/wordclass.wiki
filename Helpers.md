@@ -1,4 +1,4 @@
-General helpers, to make frequent complicated calls easier.
+General helpers, to make frequent or complicated calls easier.
 
 ```php
 // Used in the examples below
