@@ -6,6 +6,7 @@ $encryptionKey = base64_encode(openssl_random_pseudo_bytes(32));
 ```
 
 ```php
+// Obviously, don't copy-paste this key into your own code
 $crypto = new \Nerbiz\Wordclass\Crypto(
     '62Yvf/E0WB6RU1C2P5XZptpyIdTDleb69FIAO4TB9R4='
 );
