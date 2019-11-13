@@ -18,7 +18,7 @@ $plugins->setConfig([
 Below is the simplest way to require or recommend plugins, just list the names of the plugins you wish to include. This assumes that the slugs matches the names (for instance, 'Disable Blog' has the slug 'disable-blog').
 
 ```php
-$plugins->attach([
+$plugins->include([
     'Disable Blog',
     'Disable Feeds',
     'Regenerate Thumbnails',
@@ -28,7 +28,7 @@ $plugins->attach([
 If a slug doesn't match the name, as is the case with the 'Yoast SEO' plugin, for example, an options array is required, containing the slug. By doing so, the other array entries also need to have an options array, which can be empty. It is also possible to make plugins required, instead of recommended, by setting the 'required' option to `true`.
 
 ```php
-$plugins->attach([
+$plugins->include([
     'Disable Blog' => [],
     'Disable Feeds' => [],
     'Regenerate Thumbnails' => [
