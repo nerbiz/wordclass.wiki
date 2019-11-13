@@ -19,3 +19,5 @@
 [Init](https://github.com/nerbiz/wordclass/wiki/Init)
 
 [Mail](https://github.com/nerbiz/wordclass/wiki/Mail)
+
+[Options](https://github.com/nerbiz/wordclass/wiki/Options)
