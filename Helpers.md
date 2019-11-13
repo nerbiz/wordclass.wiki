@@ -1,5 +1,7 @@
 General helpers, to make frequent or complicated calls easier.
 
+Helper functions exist for these methods, see [Helper functions](https://github.com/nerbiz/wordclass/wiki/Init#helper-functions) for more information.
+
 ```php
 // Used in the examples below
 $helpers = \Nerbiz\Wordclass\Helpers();
