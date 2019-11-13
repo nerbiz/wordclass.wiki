@@ -41,7 +41,7 @@ Adjust columns with the `PostColumnsEditor` class:
 ```php
 // The constructor needs a post type ID
 // Note that a prefix needs to be provided, it will not be automatically prepended
-(new PostColumnsEditor('pre_calendar_item'))
+(new PostColumnsEditor('pfx_calendar_item'))
     ->addColumn($startDateColumn)
     // Remove a column if needed
     ->removeColumn('title')
