@@ -6,7 +6,9 @@ $encryptionKey = base64_encode(openssl_random_pseudo_bytes(32));
 ```
 
 ```php
-$crypto = new \Nerbiz\Wordclass\Crypto('62Yvf/E0WB6RU1C2P5XZptpyIdTDleb69FIAO4TB9R4=');
+$crypto = new \Nerbiz\Wordclass\Crypto(
+    '62Yvf/E0WB6RU1C2P5XZptpyIdTDleb69FIAO4TB9R4='
+);
 
 // CzCfwzSn1I8AuTVuVvas7Q==:PYkZh7DKy2RpV2Cxf0pkwA==
 $encrypted = $crypto->encrypt('original-value');
