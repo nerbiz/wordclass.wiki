@@ -1,6 +1,6 @@
 Use this class to require or recommend plugins for your theme, which will show a message at the top of admin pages, containing links to install the plugins.
 
-This class uses the [TGMPA package](http://tgmpluginactivation.com), see the [documentation](http://tgmpluginactivation.com/configuration/) for more information
+This class uses the [TGMPA package](http://tgmpluginactivation.com), see the [documentation](http://tgmpluginactivation.com/configuration/) for more information.
 
 ```php
 // Used in the examples below
