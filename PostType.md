@@ -1,6 +1,20 @@
 Use this class to easily create post types.
 
-Every method is explained below, and a full example is shown at the bottom.
+Here is an example of a post type for calendar items. Below that, every available method is explained in detail.
+
+```php
+$postType = (new \Nerbiz\Wordclass\PostType('calendar_item'))
+    ->setSingularName('Calendar item')
+    ->setPluralName('Calendar items')
+    ->setSupports(['title', 'editor', 'thumbnail'])
+    ->setArguments([
+        'public' => true,
+        'publicly_queryable' => true,
+        // Enable Gutenberg editor
+        'show_in_rest' => true,
+    ])
+    ->create();
+```
 
 ## Creating a PostType object
 
@@ -94,4 +108,12 @@ $postType->setArguments([
     // Enable Gutenberg editor
     'show_in_rest' => true,
 ]);
+```
+
+## Registering the post type
+
+When all the values have been set, use the `register()` method to register the post type.
+
+```php
+$postType->register();
 ```
