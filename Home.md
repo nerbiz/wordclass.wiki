@@ -1,5 +1,3 @@
-# Installation and usage
-
 ## Installation
 
 Include this project with [Composer](https://getcomposer.org). You can put it anywhere, but I suggest putting it in your theme directory.
