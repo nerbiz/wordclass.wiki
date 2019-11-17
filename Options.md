@@ -1,4 +1,4 @@
-Provides access to options (i.e. settings), using the prefix set with [Init](https://github.com/nerbiz/wordclass/wiki/Options), so there is no need to re-type or remember the prefix.
+Provides access to options (i.e. settings), using the prefix set with [Init](https://github.com/nerbiz/wordclass/wiki/Init), so there is no need to re-type or remember the prefix.
 
 The `get()` method returns `null`, if the option doesn't exist or is empty.
 
