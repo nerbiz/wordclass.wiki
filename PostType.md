@@ -87,6 +87,8 @@ $postType->setTaxonomies('category');
 // Using a Taxonomy object (shortened here for brevity)
 $taxonomy = new \Nerbiz\Wordclass\Taxonomy('event_type');
 $postType->setTaxonomies($taxonomy);
+// Works the same as
+$postType->setTaxonomies('pfx_event_type');
 
 // Multiple taxonomies
 $postType->setTaxonomies(['category', $taxonomy]);
