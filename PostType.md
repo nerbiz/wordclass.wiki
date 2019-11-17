@@ -23,12 +23,12 @@ $postType->setSingularName('Calendar item')
     ->setPluralName('Calendar items');
 ```
 
-## Setting the post type parent slug
+## Setting the permastruct slug
 
-The slug is used in the URL, for example: https://example.com/calendar-items/general-meeting, where 'calendar-items' is the parent slug. In case the slug is not set, it will be created from the plural name set with `setPluralName()`. In this example: 'Calendar items' becomes 'calendar-items'.
+The slug is used in the URL, for example: https://example.com/calendar-items/general-meeting, where 'calendar-items' is the permastruct slug. In case the slug is not set, it will be created from the plural name set with `setPluralName()`. In this example: 'Calendar items' becomes 'calendar-items'.
 
 ```php
-$postType->setSlug('parent-slug');
+$postType->setSlug('new-slug');
 ```
 
 ## Setting the post type description
@@ -74,4 +74,24 @@ $postType->setTaxonomies($taxonomy);
 
 // Multiple taxonomies
 $postType->setTaxonomies(['category', $taxonomy]);
+```
+
+## Setting arguments for the post type
+
+A number of arguments are automatically set, based on what has been set with the above methods: 'label' (plural), 'labels', 'description', 'supports', 'taxonomies' and 'rewrite/slug' (only the slug of 'rewrite' is set).
+
+If you would like to change some, or add others, use the `setArguments()` method, they will be merged/replaced with the defaults.
+
+Refer to the [register_post_type() documentation](https://developer.wordpress.org/reference/functions/register_post_type/) for the full list of available arguments.
+
+```php
+$postType->setArguments([
+    'public' => true,
+    'rewrite' => [
+        'slug' => 'new-slug',
+        'with_front' => false,
+    ],
+    // Enable Gutenberg editor
+    'show_in_rest' => true,
+]);
 ```
