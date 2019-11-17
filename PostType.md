@@ -78,17 +78,17 @@ $postType->setSupports(['title', 'editor', 'thumbnail']);
 
 ## Setting taxonomies for the post type
 
-If you wish to attach one or more taxonomies to the post type, you can use `setTaxonomies()`. This method supports either a string or [Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy) object, or an array of them.
+If you wish to attach one or more taxonomies to the post type, you can use `setTaxonomies()`, using an array of strings and/or [Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy) objects.
 
 ```php
 // Using a default Wordpress taxonomy
-$postType->setTaxonomies('category');
+$postType->setTaxonomies(['category']);
 
 // Using a Taxonomy object (shortened here for brevity)
 $taxonomy = new \Nerbiz\Wordclass\Taxonomy('event_type');
-$postType->setTaxonomies($taxonomy);
+$postType->setTaxonomies([$taxonomy]);
 // Works the same as
-$postType->setTaxonomies('pfx_event_type');
+$postType->setTaxonomies(['pfx_event_type']);
 
 // Multiple taxonomies
 $postType->setTaxonomies(['category', $taxonomy]);
