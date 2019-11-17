@@ -38,3 +38,15 @@ You can set the description of the post type with `setDescription()`:
 ```php
 $postType->setDescription('Upcoming events of our company');
 ```
+
+## Setting the post type labels
+
+By default, the labels are set automatically, using the singular and plural names of the post type, like 'Add new Calendar item' or 'All Calendar items'. You can change these values with `setLabels()`, they will be merged/replaced with the defaults. Refer to the [full list of available labels](https://developer.wordpress.org/reference/functions/get_post_type_labels/) to decide which labels to edit.
+
+```php
+// Change 2 values, the rest will be the default values
+$postType->setLabels([
+    'add_new' => 'Add a new one',
+    'archives' => 'Calendar items overview',
+]);
+```
