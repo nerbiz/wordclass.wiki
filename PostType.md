@@ -13,7 +13,7 @@ $postType = (new \Nerbiz\Wordclass\PostType('calendar_item'))
         // Enable Gutenberg editor
         'show_in_rest' => true,
     ])
-    ->create();
+    ->register();
 ```
 
 ## Creating a PostType object
