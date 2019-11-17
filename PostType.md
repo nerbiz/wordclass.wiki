@@ -1,6 +1,6 @@
 Use this class to easily create post types.
 
-Here is an example of a post type for calendar items. Below that, every available method is explained in detail.
+Here is an example of registering a post type for calendar items. Below that, every available method is explained in detail.
 
 ```php
 $postType = (new \Nerbiz\Wordclass\PostType('calendar_item'))
