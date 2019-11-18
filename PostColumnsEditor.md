@@ -44,7 +44,7 @@ $postColumnsEditor->removeColumn('title');
 
 ## Setting the default ordering
 
-To change the default ordering of the columns, which is 'date' (descending) for blog posts, for instance, use the methods shown below. The default ordering is applied when opening the page, so when no manual ordering has been chosen, i.e. by clicking on a column title.
+To change the default ordering of the columns, which is 'date' (descending) for blog posts, for instance, use the methods shown below. The default ordering is applied when opening the page, so when no ordering has been chosen, i.e. by clicking on a column title.
 
 ```php
 $postColumnsEditor->setDefaultOrderByMethod('meta_start_timestamp')
