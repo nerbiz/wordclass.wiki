@@ -7,9 +7,10 @@ The constructor takes the section ID, title, subtitle and input fields. The sect
 There are many types of input fields, refer to [InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields) for more information. The field name format is also explained there.
 
 ```php
+use Nerbiz\Wordclass\SettingsPageSection;
 use Nerbiz\Wordclass\InputFields\TextInputField;
 
-$section = new \Nerbiz\Wordclass\SettingsPageSection('social', 'Social media', null, [
+$section = new SettingsPageSection('social', 'Social media', null, [
     new TextInputField('facebook_url', 'Facebook'),
     new TextInputField('twitter_url', 'Twitter'),
     new TextInputField('instagram_url', 'Instagram'),
