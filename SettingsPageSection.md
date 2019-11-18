@@ -2,7 +2,7 @@ This class is used by [SettingsPage](https://github.com/nerbiz/wordclass/wiki/Se
 
 ## Creating a SettingsPageSection object
 
-The constructor takes the section ID, title, subtitle and input fields. The section ID is used in the input fields' names, to help making them unique.
+The constructor takes the section ID, title, subtitle and an array of input fields. The section ID is used in the input fields' names, to help making them unique.
 
 There are many types of input fields, refer to [InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields) for more information. The field name format is also explained there.
 
