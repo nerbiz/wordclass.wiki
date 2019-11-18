@@ -17,22 +17,44 @@ PostColumnsEditor::addOrderByMethod(
 );
 ```
 
-## Adjust columns
+## Creating a PostColumnsEditor object
+
+The constructor only takes a post type ID, and doesn't add a prefix (from [Init](https://github.com/nerbiz/wordclass/wiki/Init), because not all post types have that prefix, like the built-in post types, for instance.
+
+```php
+// This example will edit the columns of a Calender item post type
+$postColumnsEditor = new PostColumnsEditor('pfx_calendar_item');
+```
+
+## Adding a column
 
 In order to add a column, you first need to create a [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn) instance.
 
-Adjust columns with the `PostColumnsEditor` class:
+```php
+$postColumnsEditor->addColumn($startDateColumn);
+```
+
+## Removing a column
+
+You can remove a column with the `removeColumn()` method.
 
 ```php
-// The constructor needs a post type ID
-// Note that a prefix needs to be provided, it will not be automatically prepended
-(new PostColumnsEditor('pfx_calendar_item'))
-    ->addColumn($startDateColumn)
-    // Remove a column if needed
-    ->removeColumn('title')
-    // The default order-by method (and order) when opening the post overview page
-    ->setDefaultOrderByMethod('meta_start_timestamp')
-    ->setDefaultOrder('desc')
-    // Don't forget this one, or nothing will happen
-    ->apply();
+$postColumnsEditor->removeColumn('title');
+```
+
+## Setting the default ordering
+
+To change the default ordering of the columns, which is 'date' (descending) for blog posts, for instance, use the methods shown below. The default ordering is applied when opening the page, so when no manual ordering has been chosen, i.e. by clicking on a column title.
+
+```php
+$postColumnsEditor->setDefaultOrderByMethod('meta_start_timestamp')
+    ->setDefaultOrder('desc');
+```
+
+## Apply all settings
+
+When all values are set, call the `apply()` method to apply them.
+
+```php
+$postColumnsEditor->apply();
 ```
