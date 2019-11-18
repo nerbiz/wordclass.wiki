@@ -31,3 +31,5 @@
 [PostColumnsEditor](https://github.com/nerbiz/wordclass/wiki/PostColumnsEditor)
 
 [PostType](https://github.com/nerbiz/wordclass/wiki/PostType)
+
+[SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
