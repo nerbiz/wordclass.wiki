@@ -11,8 +11,8 @@ use Nerbiz\Wordclass\SettingsPageSection;
 use Nerbiz\Wordclass\InputFields\TextInputField;
 
 $section = new SettingsPageSection('social', 'Social media', null, [
-    new TextInputField('facebook_url', 'Facebook'),
-    new TextInputField('twitter_url', 'Twitter'),
-    new TextInputField('instagram_url', 'Instagram'),
+    new TextInputField('facebook_url', 'Facebook URL'),
+    new TextInputField('twitter_url', 'Twitter URL'),
+    new TextInputField('instagram_url', 'Instagram URL'),
 ]);
 ```
