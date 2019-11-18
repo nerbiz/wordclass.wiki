@@ -4,7 +4,7 @@ The Wordpress Settings API can be a bit confusing or overwhelming, and this clas
 
 ```php
 // There is no constructor
-$settingsPage = new SettingsPage();
+$settingsPage = new \Nerbiz\Wordclass\SettingsPage();
 ```
 
 ## Setting the page title
@@ -77,11 +77,22 @@ Use the `addSection()` method to add settings sections to the page.
 This method requires a [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection) object as its only parameter.
 
 ```php
-$this->settingsPage->addSection(
+use Nerbiz\Wordclass\SettingsPageSection;
+use Nerbiz\Wordclass\InputFields\TextInputField;
+
+$settingsPage->addSection(
     new SettingsPageSection('social', 'Social media', null, [
         new TextInputField('facebook_url', 'Facebook'),
         new TextInputField('twitter_url', 'Twitter'),
         new TextInputField('instagram_url', 'Instagram'),
     ])
 );
+```
+
+## Creating the settings page
+
+When all the values have been set, call the `create()` method to create the settings page.
+
+```php
+$settingsPage->create();
 ```
