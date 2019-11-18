@@ -34,6 +34,10 @@
 
 [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
 
+## Helper functions
+
+[Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
+
 ### Used by PostColumnsEditor
 
 [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn)
