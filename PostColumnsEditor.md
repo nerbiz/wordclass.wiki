@@ -15,26 +15,7 @@ PostColumnsEditor::addOrderByMethod(
 );
 ```
 
-In order to add a column, you first need to create a `PostColumn` instance:
-
-```php
-// The constructor needs a name (identifier) and column title
-$startDateColumn = (new PostColumn('start_date', 'Start date'))
-    // The order-by method to use when sorting this column
-    // (The default is 'date')
-    ->setOrderBy('meta_start_timestamp')
-    // The column to place this column after
-    ->setAfter('title')
-    // The callback function that decides what to put in cells in this column
-    // This callback will only receive the ID of the post of a row
-    ->setRenderFunction(function (int $postId) {
-        $startTimestamp = get_post_meta($postId, '_start_timestamp', true);
-        if (trim($startTimestamp) !== '') {
-            return date('j F Y, G:i');
-        }
-        return '-';
-    });
-```
+In order to add a column, you first need to create a [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn) instance.
 
 Adjust columns with the `PostColumnsEditor` class:
 
