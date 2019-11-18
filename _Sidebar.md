@@ -38,14 +38,14 @@
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
 
-### Used by PostColumnsEditor
+#### Used by PostColumnsEditor
 
 [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn)
 
-### Used by SettingsPage
+#### Used by SettingsPage
 
 [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection)
 
-### Used by SettingsPageSection
+#### Used by SettingsPageSection
 
 [InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields)
