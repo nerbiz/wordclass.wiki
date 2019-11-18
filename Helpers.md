@@ -1,6 +1,6 @@
 General helpers, to make frequent or complicated calls easier.
 
-Helper functions exist for these methods, see [Helper functions](https://github.com/nerbiz/wordclass/wiki/Init#helper-functions) for more information.
+Helper functions exist for these methods, see [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions) for more information.
 
 ```php
 // Used in the examples below
