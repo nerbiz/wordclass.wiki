@@ -33,3 +33,7 @@
 [PostType](https://github.com/nerbiz/wordclass/wiki/PostType)
 
 [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
+
+## Used by PostColumnsEditor
+
+[PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn)
