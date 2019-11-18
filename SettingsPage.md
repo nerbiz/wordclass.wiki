@@ -34,7 +34,7 @@ $settingsPage->setPageSlug('custom-settings-page');
 
 ## Setting the required capability
 
-As with the Settings API, the default required capability is 'manage_options', and you can change that to allow non-admins to also be able to work with the settings page.
+As with the Settings API, the default required capability is 'manage_options', and you can change that to allow non-admins to also be able to work with the settings page. It is also possible to set the capability by role, for when you don't know which capability you need to set.
 See the [Wordpress roles and capabilities](https://wordpress.org/support/article/roles-and-capabilities/) for the full list of available capabilities.
 
 ```php
@@ -42,6 +42,11 @@ See the [Wordpress roles and capabilities](https://wordpress.org/support/article
 $settingsPage->setCapability('edit_posts');
 
 // Setting the capability by user role
-$settingsPage->setRole('superadmin');
-$settingsPage->setRole('admin');
+// All possibilities are listed here
+$settingsPage->setCapabilityByRole('superadmin');
+$settingsPage->setCapabilityByRole('admin');
+$settingsPage->setCapabilityByRole('editor');
+$settingsPage->setCapabilityByRole('author');
+$settingsPage->setCapabilityByRole('contributor');
+$settingsPage->setCapabilityByRole('subscriber');
 ```
