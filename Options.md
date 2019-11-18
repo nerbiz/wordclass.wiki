@@ -2,7 +2,7 @@ Provides access to options (i.e. settings), using the prefix set with [Init](htt
 
 The `get()` method returns `null`, if the option doesn't exist or is empty.
 
-The `nw_get_option()` helper function is a wrapper for the `get()` method, see [Helper functions](https://github.com/nerbiz/wordclass/wiki/Init#helper-functions) for more information.
+The `nw_get_option()` helper function is a wrapper for the `get()` method, see [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions) for more information.
 
 ```php
 // The examples below assume that 'pfx' is the prefix
