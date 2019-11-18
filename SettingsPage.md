@@ -3,5 +3,45 @@ The Wordpress Settings API can be a bit confusing or overwhelming, and this clas
 ## Creating a SettingsPage object
 
 ```php
+// There is no constructor
 $settingsPage = new SettingsPage();
+```
+
+## Setting the page title
+
+The page title defaults to 'Theme settings', but you can customize it with `setPageTitle()`. This will be used as the title on the page, but also in the admin menu.
+
+```php
+$settingsPage->setPageTitle('General settings');
+```
+
+## Setting the parent page
+
+To make the settings page a subpage of an existing page, use the `setParentSlug()` method. This can be either the slug of the parent menu item, or a filename of a standard Wordpress admin page.
+
+```php
+// Add the page as a subpage of the normal Settings page
+$settingsPage->setParentSlug('options-general.php');
+```
+
+## Setting the page slug
+
+By default, the slug is derived from the page title, e.g. 'General settings' becomes 'general-settings'. If you wish to customize it, use the `setPageSlug()` method.
+
+```php
+$settingsPage->setPageSlug('custom-settings-page');
+```
+
+## Setting the required capability
+
+As with the Settings API, the default required capability is 'manage_options', and you can change that to allow non-admins to also be able to work with the settings page.
+See the [Wordpress roles and capabilities](https://wordpress.org/support/article/roles-and-capabilities/) for the full list of available capabilities.
+
+```php
+// Setting the capability by its name
+$settingsPage->setCapability('edit_posts');
+
+// Setting the capability by user role
+$settingsPage->setRole('superadmin');
+$settingsPage->setRole('admin');
 ```
