@@ -1,0 +1,17 @@
+This class is used by [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage).
+
+## Creating a SettingsPageSection object
+
+The constructor takes the section ID, title, subtitle and input fields. The section ID is used in the input fields' names, to help making them unique.
+
+There are many types of input fields, refer to [InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields) for more information. The field name format is also explained there.
+
+```php
+use Nerbiz\Wordclass\InputFields\TextInputField;
+
+$section = new \Nerbiz\Wordclass\SettingsPageSection('social', 'Social media', null, [
+    new TextInputField('facebook_url', 'Facebook'),
+    new TextInputField('twitter_url', 'Twitter'),
+    new TextInputField('instagram_url', 'Instagram'),
+]);
+```
