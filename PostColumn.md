@@ -34,6 +34,7 @@ Rendering each column cell is done with callbacks, which you can set with `setRe
 
 ```php
 $startDateColumn->setRenderFunction(function (int $postId) {
+    // This example formats a date, based on a meta value
     $startTimestamp = get_post_meta($postId, '_start_timestamp', true);
 
     if (trim($startTimestamp) !== '') {
