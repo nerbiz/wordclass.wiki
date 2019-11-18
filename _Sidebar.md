@@ -44,4 +44,4 @@
 
 ### Used by SettingsPageSection
 
-[AbstractInputField](https://github.com/nerbiz/wordclass/wiki/AbstractInputField)
+[InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields)
