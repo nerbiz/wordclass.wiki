@@ -41,3 +41,7 @@
 ### Used by SettingsPage
 
 [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection)
+
+### Used by SettingsPageSection
+
+[AbstractInputField](https://github.com/nerbiz/wordclass/wiki/AbstractInputField)
