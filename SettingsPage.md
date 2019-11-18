@@ -72,5 +72,16 @@ $settingsPage->setMenuPosition(6);
 
 ## Adding sections to the page
 
+Use the `addSection()` method to add settings sections to the page.
+
+This method requires a [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection) object as its only parameter.
+
 ```php
+$this->settingsPage->addSection(
+    new SettingsPageSection('social', 'Social media', null, [
+        new TextInputField('facebook_url', 'Facebook'),
+        new TextInputField('twitter_url', 'Twitter'),
+        new TextInputField('instagram_url', 'Instagram'),
+    ])
+);
 ```
