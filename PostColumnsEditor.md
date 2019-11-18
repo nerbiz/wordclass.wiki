@@ -1,5 +1,7 @@
 With this class you can adjust the columns on post overview pages.
 
+## Adding an order-by method
+
 Columns support sorting, and with custom columns, it is likely to also make custom order-by methods. Use the static `addOrderByMethod()` to add an order-by method. The reason that this is static, is because this way, multiple custom columns can use the same custom order-by method.
 
 ```php
@@ -14,6 +16,8 @@ PostColumnsEditor::addOrderByMethod(
     }
 );
 ```
+
+## Adjust columns
 
 In order to add a column, you first need to create a [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn) instance.
 
