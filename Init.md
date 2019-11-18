@@ -106,18 +106,4 @@ To include some helper functions, call this method:
 $init->includeHelperFunctions();
 ```
 
-The functions below are included. They don't add anything new, but are just wrappers for easier access to frequently used features. See [Helpers](https://github.com/nerbiz/wordclass/wiki/Helpers) and [Options](https://github.com/nerbiz/wordclass/wiki/Options) for more information.
-
-```php
-// Wrapper for Helpers::getImage()
-nw_get_image();
-
-// Wrapper for Helpers::getFeaturedImage()
-nw_get_featured_image();
-
-// Wrapper for Helpers::getOptionImage()
-nw_get_option_image();
-
-// Wrapper for Options::get()
-nw_get_option();
-```
+The helper functions are listed on the [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions) page.
