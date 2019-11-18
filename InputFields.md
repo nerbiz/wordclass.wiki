@@ -2,7 +2,7 @@ These classes are used by [SettingsPageSection](https://github.com/nerbiz/wordcl
 
 ## Basic structure
 
-All input field classes extend `AbstractInputField`. The constructor takes the field name, title (label) and optionally a description, though some input fields have a different constructor, as shown in the examples below. A description will be placed under the input field.
+All input field classes extend `AbstractInputField`. The constructor takes the field name, title (label) and optionally a description, though some input fields have a different constructor, as shown in the examples below. If a description is set, it will be placed under the input field.
 
 These are all the available input fields:
 
