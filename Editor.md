@@ -83,7 +83,7 @@ $editor->addPlugin('table', 'indent', 2);
 
 ## Adding a shortcodes dropdown
 
-How Shortcode objects are created is explained on [the Shortcode wiki page](https://github.com/nerbiz/wordclass/wiki/Shortcode).  
+How Shortcode objects are created is explained on the [Shortcode page](https://github.com/nerbiz/wordclass/wiki/Shortcode).  
 You can add shortcodes to a dropdown menu in a TinyMCE toolbar with `addShortcodesDropdown()`, so you can interactively add it to your post content using a modal dialog.
 
 ```php
