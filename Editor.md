@@ -80,3 +80,11 @@ $editor->addPlugin('table', 'italic');
 // The button can be added after another button on another toolbar (2, 3 or 4)
 $editor->addPlugin('table', 'indent', 2);
 ```
+
+## Removing the 'H1' option
+
+For SEO purposes, it is advisable to not let an author insert `<h1>` tags inside content. Use the `removeH1FromFormats()` method to remove this option.
+
+```php
+$editor->removeH1FromFormats();
+```
