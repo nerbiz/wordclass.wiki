@@ -80,26 +80,3 @@ $editor->addPlugin('table', 'italic');
 // The button can be added after another button on another toolbar (2, 3 or 4)
 $editor->addPlugin('table', 'indent', 2);
 ```
-
-## Adding a shortcodes dropdown
-
-How Shortcode objects are created is explained on the [Shortcode page](https://github.com/nerbiz/wordclass/wiki/Shortcode).  
-You can add shortcodes to a dropdown menu in a TinyMCE toolbar with `addShortcodesDropdown()`, so you can interactively add it to your post content using a modal dialog.
-
-```php
-use Nerbiz\Wordclass\Shortcode;
-
-$shortcodeOne = (new Shortcode())->setTag(...) // And so on
-$shortcodeTwo = (new Shortcode())->setTag(...) // And so on
-
-// Add the shortcodes dropdown menu to the editor
-$editor->addShortcodesDropdown([
-    $shortcodeOne,
-    $shortcodeTwo,
-]);
-
-// Like adjusting the buttons, this method also supports optionally placing
-// the dropdown after another button, in another toolbar (2, 3 or 4)
-$editor->addShortcodesDropdown([...], 'italic');
-$editor->addShortcodesDropdown([...], 'indent', 2);
-```
