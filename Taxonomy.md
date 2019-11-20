@@ -67,3 +67,21 @@ $taxonomy->setLabels([
     'archives' => 'Event types overview',
 ]);
 ```
+
+## Setting post types that have this taxonomy
+
+If you wish to attach one or more post type to the taxonomy, you can use `setPostTypes()`, using an array of strings and/or [PostType](https://github.com/nerbiz/wordclass/wiki/PostType) objects.
+
+```php
+// Using a default Wordpress post type
+$postType->setPostTypes(['post']);
+
+// Using a PostType object (shortened here for brevity)
+$postType = new \Nerbiz\Wordclass\PostType('calender_item');
+$taxonomy->setPostTypes([$postName]);
+// Works the same as
+$taxonomy->setPostTypes(['pfx_calendar_item']);
+
+// Multiple taxonomies
+$postType->setPostTypes(['post', $postType]);
+```
