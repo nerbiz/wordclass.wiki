@@ -16,7 +16,8 @@ Enable featured images for one or more, or all post types.
 // Enable for all post types
 $theme->enableFeaturedImages();
 
-// Enable for 'post' and 'pfx_calendar_item' post types, assuming 'pfx' is the prefix
+// Enable for 'post' and 'pfx_calendar_item' post types,
+// assuming 'pfx' is the prefix set with Init
 $postType = new \Nerbiz\Wordclass\PostType('calendar_item');
 $theme->enableFeaturedImages(['post', $postType]);
 ```
