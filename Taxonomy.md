@@ -45,3 +45,11 @@ The slug is used in the URL, for example: https://example.com/event-types, where
 ```php
 $taxonomy->setSlug('new-slug');
 ```
+
+## Setting the description
+
+You can set the description of the taxonomy with `setDescription()`:
+
+```php
+$taxonomy->setDescription('Types of upcoming events of our company');
+```
