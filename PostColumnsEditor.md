@@ -28,7 +28,7 @@ $postColumnsEditor = new PostColumnsEditor('pfx_calendar_item');
 
 ## Adding a column
 
-In order to add a column, you first need to create a [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn) instance.
+In order to add a column, you first need to create a [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn) object.
 
 ```php
 $postColumnsEditor->addColumn($startDateColumn);
