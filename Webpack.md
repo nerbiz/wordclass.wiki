@@ -1,4 +1,4 @@
-This class makes it easy to get assets using a [Webpack](https://webpack.js.org/) manifest, if you use that in your theme.
+This class makes it easy to get asset URLs using a [Webpack](https://webpack.js.org/) manifest, if you use that in your theme.
 
 ## Reading a manifest file
 
