@@ -37,3 +37,11 @@ The name of the taxonomy is used in the admin menu and other places.
 $taxonomy->setSingularName('Event type')
     ->setPluralName('Event types');
 ```
+
+## Setting the permastruct slug
+
+The slug is used in the URL, for example: https://example.com/event-types, where 'event-types' is the permastruct slug. In case the slug is not set, it will be created from the plural name set with `setPluralName()`. In this example: 'Event types' becomes 'event-types'.
+
+```php
+$taxonomy->setSlug('new-slug');
+```
