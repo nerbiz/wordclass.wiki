@@ -2,7 +2,7 @@ This class makes it easy to get asset URLs using a [Webpack](https://webpack.js.
 
 ## Reading a manifest file
 
-Use the `readManifest()` method to get the contents of a Webpack manifest file. The path defaults to a 'manifest.json' file, in the 'dist' directory of your theme. You can change this path, by passing it as an argument.
+Use the `readManifest()` method to get the contents of a Webpack manifest file. The path defaults to a 'manifest.json' file in the 'dist' directory of your theme. You can change this path, by passing it as an argument.
 
 ```php
 $webpack = new \Nerbiz\Wordclass\Webpack();
