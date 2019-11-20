@@ -2,7 +2,7 @@ With this class you can adjust the columns on post overview pages.
 
 ## Adding an order-by method
 
-Columns support sorting, and with custom columns, it is likely to also make custom order-by methods. Use the static `addOrderByMethod()` to add an order-by method. The reason that this is static, is because this way, multiple custom columns can use the same custom order-by method.
+Columns support sorting, and with custom columns, it is likely to also make custom order-by methods. Use the static `addOrderByMethod()` to add an order-by method. The reason that this is static, is because this way, a custom order-by method can be reused across multiple post types.
 
 ```php
 // Add an order-by method, by providing a name and a callback
@@ -19,7 +19,7 @@ PostColumnsEditor::addOrderByMethod(
 
 ## Creating a PostColumnsEditor object
 
-The constructor only takes a post type ID, and doesn't add a prefix (from [Init](https://github.com/nerbiz/wordclass/wiki/Init), because not all post types have that prefix, like the built-in post types, for instance.
+The constructor only takes a post type ID, and doesn't add a prefix (from [Init](https://github.com/nerbiz/wordclass/wiki/Init)), because not all post types have that prefix, like the built-in post types, for instance.
 
 ```php
 // This example will edit the columns of a Calender item post type
