@@ -13,7 +13,7 @@ $postType = new PostType('calendar_item');
 // Add a breadcrumb linking to post ID 23 at the default offset
 // On a calendar item page
 $yoast->addBreadcrumb($postType, 23);
-// Does the same as
+// Does the same as this, assuming the prefix 'pfx' is set in Init
 $yoast->addBreadcrumb('pfx_calendar_item', 23);
 
 // Add a breadcrumb as the third last item
