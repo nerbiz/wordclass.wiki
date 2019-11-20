@@ -85,3 +85,31 @@ $taxonomy->setPostTypes(['pfx_calendar_item']);
 // Multiple taxonomies
 $postType->setPostTypes(['post', $postType]);
 ```
+
+## Setting arguments
+
+A number of arguments are automatically set, based on what has been set with the above methods: 'label' (plural), 'labels', 'description' and 'rewrite/slug' (only the slug of 'rewrite' is set).
+
+If you would like to change some, or add others, use the `setArguments()` method, they will be merged/replaced with the defaults.
+
+Refer to the [register_taxonomy() documentation](https://developer.wordpress.org/reference/functions/register_taxonomy/) for the full list of available arguments.
+
+```php
+$taxonomy->setArguments([
+    'public' => true,
+    'rewrite' => [
+        'slug' => 'new-slug',
+        'with_front' => false,
+    ],
+    // Enable on Gutenberg edit page
+    'show_in_rest' => true,
+]);
+```
+
+## Registering
+
+When all the values have been set, use the `register()` method to register the taxonomy.
+
+```php
+$taxonomy->register();
+```
