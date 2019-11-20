@@ -11,7 +11,9 @@ $webpack = new \Nerbiz\Wordclass\Webpack();
 $webpack->readManifest();
 
 // Read from a custom location
-$webpack->readManifest(get_stylesheet_directory() . '/assets/compiled/manifest.json');
+$webpack->readManifest(
+    get_stylesheet_directory() . '/assets/compiled/manifest.json'
+);
 ```
 
 ## Getting an asset URL
