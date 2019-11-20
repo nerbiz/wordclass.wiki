@@ -27,7 +27,7 @@ The `PostType` constructor takes only the ID of the post type, which is used in 
 $postType = new \Nerbiz\Wordclass\PostType('calendar_item');
 ```
 
-## Setting the name of the post type
+## Setting the name
 
 The name of the post type is used in the admin menu and other places.
 
@@ -45,7 +45,7 @@ The slug is used in the URL, for example: https://example.com/calendar-items/gen
 $postType->setSlug('new-slug');
 ```
 
-## Setting the post type description
+## Setting the description
 
 You can set the description of the post type with `setDescription()`:
 
@@ -53,7 +53,7 @@ You can set the description of the post type with `setDescription()`:
 $postType->setDescription('Upcoming events of our company');
 ```
 
-## Setting the post type labels
+## Setting the labels
 
 By default, the labels are set automatically, using the singular and plural names of the post type, like 'Add new Calendar item' or 'All Calendar items'. You can change these values with `setLabels()`, they will be merged/replaced with the defaults.
 
@@ -76,7 +76,7 @@ Refer to [the Wordpress developer page](https://developer.wordpress.org/referenc
 $postType->setSupports(['title', 'editor', 'thumbnail']);
 ```
 
-## Setting taxonomies for the post type
+## Setting taxonomies
 
 If you wish to attach one or more taxonomies to the post type, you can use `setTaxonomies()`, using an array of strings and/or [Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy) objects.
 
@@ -94,7 +94,7 @@ $postType->setTaxonomies(['pfx_event_type']);
 $postType->setTaxonomies(['category', $taxonomy]);
 ```
 
-## Setting arguments for the post type
+## Setting arguments
 
 A number of arguments are automatically set, based on what has been set with the above methods: 'label' (plural), 'labels', 'description', 'supports', 'taxonomies' and 'rewrite/slug' (only the slug of 'rewrite' is set).
 
@@ -114,7 +114,7 @@ $postType->setArguments([
 ]);
 ```
 
-## Registering the post type
+## Registering
 
 When all the values have been set, use the `register()` method to register the post type.
 
