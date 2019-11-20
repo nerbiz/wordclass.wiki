@@ -16,3 +16,14 @@ $taxonomy = (new \Nerbiz\Wordclass\Taxonomy('event_type'))
     ])
     ->register();
 ```
+
+## Creating a Taxonomy object
+
+The `Taxonomy` constructor takes only the ID of the taxonomy, which is automatically prefixed with the prefix set in [Init](https://github.com/nerbiz/wordclass/wiki/Init).
+
+```php
+// This example assumes that 'pfx' is the prefix
+
+// The taxonomy will be registered as 'pfx_event_type'
+$taxonomy = new \Nerbiz\Wordclass\Taxonomy('event_type');
+```
