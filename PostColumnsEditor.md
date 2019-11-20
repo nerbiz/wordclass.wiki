@@ -19,7 +19,7 @@ PostColumnsEditor::addOrderByMethod(
 
 ## Creating a PostColumnsEditor object
 
-The constructor only takes a post type ID, and doesn't add a prefix (from [Init](https://github.com/nerbiz/wordclass/wiki/Init)), because not all post types have that prefix, like the built-in post types, for instance.
+The constructor only takes a post type ID, and doesn't add a prefix (from [Init](https://github.com/nerbiz/wordclass/wiki/Init)), because not all post types have that prefix, like the built-in post types.
 
 ```php
 // This example will edit the columns of a Calender item post type
