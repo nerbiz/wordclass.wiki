@@ -34,8 +34,6 @@
 
 [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
 
-[Shortcode](https://github.com/nerbiz/wordclass/wiki/Shortcode)
-
 ## Helper functions
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
