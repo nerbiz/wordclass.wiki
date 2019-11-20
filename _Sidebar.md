@@ -36,6 +36,8 @@
 
 [Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy)
 
+[Theme](https://github.com/nerbiz/wordclass/wiki/Theme)
+
 ## Helper functions
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
