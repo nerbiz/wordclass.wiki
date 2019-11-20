@@ -38,6 +38,8 @@
 
 [Theme](https://github.com/nerbiz/wordclass/wiki/Theme)
 
+[Utilities](https://github.com/nerbiz/wordclass/wiki/Utilities)
+
 ## Helper functions
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
