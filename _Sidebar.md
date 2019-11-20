@@ -42,6 +42,8 @@
 
 [Webpack](https://github.com/nerbiz/wordclass/wiki/Webpack)
 
+[Yoast](https://github.com/nerbiz/wordclass/wiki/Yoast)
+
 ## Helper functions
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
