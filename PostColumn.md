@@ -38,7 +38,7 @@ $startDateColumn->setRenderFunction(function (int $postId) {
     $startTimestamp = get_post_meta($postId, '_start_timestamp', true);
 
     if (trim($startTimestamp) !== '') {
-        return date('j F Y, G:i');
+        return date('j F Y, G:i', $startTimestamp);
     }
 
     return '-';
