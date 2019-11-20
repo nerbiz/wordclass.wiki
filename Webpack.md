@@ -27,7 +27,7 @@ This works well with [Assets](https://github.com/nerbiz/wordclass/wiki/Assets):
 ```php
 use \Nerbiz\Wordclass\Webpack;
 
-(new Assets())
+(new \Nerbiz\Wordclass\Assets())
     ->addThemeCss('theme-css', Webpack::getAssetUrl('theme.css'))
     ->addThemeJs('theme-js', Webpack::getAssetUrl('theme.js'))
     ->addAdminCss('admin-css', Webpack::getAssetUrl('admin.css'))
