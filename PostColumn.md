@@ -30,7 +30,7 @@ $startDateColumn->setAfter('cb');
 
 ## Defining the contents of the column cells
 
-Rendering each column cell is done with callbacks, which you can set with `setRenderFunction()`, this callback will get the post ID of the current row.
+Rendering each column cell is done with a callback, which you can set with `setRenderFunction()`, this callback will get the post ID of the current row.
 
 ```php
 $startDateColumn->setRenderFunction(function (int $postId) {
