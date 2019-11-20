@@ -34,6 +34,8 @@
 
 [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
 
+[Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy)
+
 ## Helper functions
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
