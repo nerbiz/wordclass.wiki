@@ -27,3 +27,13 @@ The `Taxonomy` constructor takes only the ID of the taxonomy, which is automatic
 // The taxonomy will be registered as 'pfx_event_type'
 $taxonomy = new \Nerbiz\Wordclass\Taxonomy('event_type');
 ```
+
+## Setting the name
+
+The name of the taxonomy is used in the admin menu and other places.
+
+```php
+// Set the singular and plural name of the post type
+$taxonomy->setSingularName('Event type')
+    ->setPluralName('Event types');
+```
