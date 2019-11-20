@@ -14,20 +14,20 @@ $webpack->readManifest();
 $webpack->readManifest(get_stylesheet_directory() . '/assets/compiled/manifest.json');
 ```
 
-## Getting asset paths
+## Getting an asset URL
 
-Use the `getAsset()` method to get the path to a compiled asset file.
+Use the `getAssetUrl()` method to get the path to a compiled asset file.
 
 ```php
-$webpack::getAsset('theme.css');
+$webpack::getAssetUrl('theme.css');
 ```
 
 This works well with [Assets](https://github.com/nerbiz/wordclass/wiki/Assets):
 
 ```php
 (new Assets())
-    ->addThemeCss('theme-css', $webpack::getAsset('theme.css'))
-    ->addThemeJs('theme-js', $webpack::getAsset('theme.js'))
-    ->addAdminCss('admin-css', $webpack::getAsset('admin.css'))
-    ->addAdminJs('admin-js', $webpack::getAsset('admin.js'))
+    ->addThemeCss('theme-css', $webpack::getAssetUrl('theme.css'))
+    ->addThemeJs('theme-js', $webpack::getAssetUrl('theme.js'))
+    ->addAdminCss('admin-css', $webpack::getAssetUrl('admin.css'))
+    ->addAdminJs('admin-js', $webpack::getAssetUrl('admin.js'))
 ```
