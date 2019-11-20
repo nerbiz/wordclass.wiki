@@ -53,3 +53,17 @@ You can set the description of the taxonomy with `setDescription()`:
 ```php
 $taxonomy->setDescription('Types of upcoming events of our company');
 ```
+
+## Setting the labels
+
+By default, the labels are set automatically, using the singular and plural names of the taxonomy, like 'Add new Event type' or 'All Event types'. You can change these values with `setLabels()`, they will be merged/replaced with the defaults.
+
+Refer to the [full list of available labels](https://developer.wordpress.org/reference/functions/get_taxonomy_labels/) to decide which labels to edit.
+
+```php
+// Change 2 labels, the rest will be the default values
+$taxonomy->setLabels([
+    'add_new' => 'Add a new one',
+    'archives' => 'Event types overview',
+]);
+```
