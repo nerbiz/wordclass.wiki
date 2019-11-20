@@ -40,6 +40,8 @@
 
 [Utilities](https://github.com/nerbiz/wordclass/wiki/Utilities)
 
+[Webpack](https://github.com/nerbiz/wordclass/wiki/Webpack)
+
 ## Helper functions
 
 [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
