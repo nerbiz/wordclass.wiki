@@ -9,7 +9,7 @@ $settingsPage = new \Nerbiz\Wordclass\SettingsPage();
 
 ## Setting the page title
 
-The page title defaults to 'Theme settings', but you can customize it with `setPageTitle()`. This will be used as the title on the page, but also in the admin menu.
+The page title defaults to 'Theme settings', but you can customize it with `setPageTitle()`. This will be used as the title on the page, and in the admin menu.
 
 ```php
 $settingsPage->setPageTitle('General settings');
