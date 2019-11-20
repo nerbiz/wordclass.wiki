@@ -24,8 +24,8 @@ $premadeShortcodes->pageLink();
 
 The constructor takes the tag of the shortcode, and a boolean indicating whether the shortcode is enclosing (defaults to false).
 
-Enclosing: [code attribute="value"]...[/code]
-Not enclosing: [code attribute="value"]
+Enclosing: `[tag attribute="value"]...[/tag]`  
+Not enclosing: `[tag attribute="value"]`
 
 ```php
 $shortcode = new Shortcode('home_url', false);
