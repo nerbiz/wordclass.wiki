@@ -16,7 +16,7 @@ $webpack->readManifest(get_stylesheet_directory() . '/assets/compiled/manifest.j
 
 ## Getting an asset URL
 
-Use the `getAssetUrl()` method to get the path to a compiled asset file.
+Use the `getAssetUrl()` method to get the URL of a compiled asset file.
 
 ```php
 $webpack::getAssetUrl('theme.css');
