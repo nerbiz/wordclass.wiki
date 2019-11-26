@@ -43,13 +43,9 @@ See the [Wordpress roles and capabilities](https://wordpress.org/support/article
 $settingsPage->setCapability('edit_posts');
 
 // Setting the capability by user role
-// All possibilities are listed here
-$settingsPage->setCapabilityByRole('superadmin');
-$settingsPage->setCapabilityByRole('admin');
+// Available options are:
+// 'superadmin', 'admin', 'editor', 'author', 'contributor' and 'subscriber'
 $settingsPage->setCapabilityByRole('editor');
-$settingsPage->setCapabilityByRole('author');
-$settingsPage->setCapabilityByRole('contributor');
-$settingsPage->setCapabilityByRole('subscriber');
 ```
 
 ## Setting the menu icon
