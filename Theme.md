@@ -56,11 +56,3 @@ $theme->addMenus([
     'footer' => 'Footer menu',
 ]);
 ```
-
-## Setting automatic page titles
-
-Wordpress has a feature of making its own `<title>` tags, and the method `automaticTitles()` enables that. Please note that when using this, you can't have your own `<title>` tag in `<head>`, and can't use the `wp_title()` function.
-
-```php
-$theme->automaticTitle();
-```
