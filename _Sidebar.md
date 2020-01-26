@@ -24,6 +24,8 @@
 
 [Options](https://github.com/nerbiz/wordclass/wiki/Options)
 
+[Pages](https://github.com/nerbiz/wordclass/wiki/Pages)
+
 [Plugins](https://github.com/nerbiz/wordclass/wiki/Plugins)
 
 [Pool](https://github.com/nerbiz/wordclass/wiki/Pool)
