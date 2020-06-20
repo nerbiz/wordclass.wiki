@@ -43,7 +43,7 @@ $theme->addMenus([
 
 ## Removing the 'generator' meta tag
 
-WordPress adds this meta tag to your <head> section:
+WordPress adds this meta tag to your &lt;head&gt; section:
 
 `<meta name="generator" content="WordPress [version]" />`
 
