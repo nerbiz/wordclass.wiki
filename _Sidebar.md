@@ -22,6 +22,8 @@
 
 [Mail](https://github.com/nerbiz/wordclass/wiki/Mail)
 
+[Media](https://github.com/nerbiz/wordclass/wiki/Media)
+
 [Options](https://github.com/nerbiz/wordclass/wiki/Options)
 
 [Pages](https://github.com/nerbiz/wordclass/wiki/Pages)
