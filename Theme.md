@@ -44,7 +44,9 @@ $theme->addMenus([
 ## Removing the 'generator' meta tag
 
 WordPress adds this meta tag to your <head> section:
+
 `<meta name="generator" content="WordPress [version]" />`
+
 This is a security issue, because it helps hackers to look for version-specific vulnerabilities. It is highly recommended to remove this meta tag, which can be easily done with this method:
 
 ```php
