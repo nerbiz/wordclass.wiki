@@ -42,7 +42,7 @@ $assets->addLoginJs(...);
 ## Remove / replace jQuery
 
 By default, you can include jQuery with the 'jquery' handle provided by Wordpress: `wp_enqueue_script('jquery');`. At the time of this writing, the version used by Wordpress is 1.12.4, and the most recent is 3.5.1.  
-If you would like to decide which version to include, and/or replacing the version that is included already, you can use `jQueryVersion()`. It deregisters the 'jquery' handle, and replaces it with a custom one.
+If you would like to decide which version to include, and/or replace the version that is included already, you can use `jQueryVersion()`. It deregisters the 'jquery' handle, and replaces it with a custom one.
 
 This is for the front-end only, the jQuery version in wp-admin is unchanged.
 
