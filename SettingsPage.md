@@ -73,10 +73,10 @@ Use the `addSection()` method to add settings sections to the page.
 This method requires a [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection) object as its only parameter.
 
 ```php
-$settingsPage->addSection(
-    // Shortened for brevity
-    new \Nerbiz\Wordclass\SettingsPageSection(...)
-);
+// Shortened for brevity
+$section = new \Nerbiz\Wordclass\SettingsPageSection(...);
+
+$settingsPage->addSection($section);
 ```
 
 ## Creating the settings page
