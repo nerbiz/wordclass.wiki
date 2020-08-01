@@ -102,7 +102,7 @@ Don't rely on these methods, as they will be deleted in a later version.
 
 ## Autoloading your own classes
 
-Deprecated: use the [https://getcomposer.org/doc/04-schema.md#psr-4](Composer autoload feature) instead.
+Deprecated: use the [Composer autoload feature](https://getcomposer.org/doc/04-schema.md#psr-4) instead.
 
 `Init` features an autoloader for convenience, so it's easier to use your own classes.  
 There is a 'relative' option, so for example, you have a class 'General' in 'classes/General.php'.  
