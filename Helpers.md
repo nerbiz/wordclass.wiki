@@ -45,10 +45,10 @@ $helpers->getFeaturedImage(45, 'medium', 'array');
 
 ## Get an image from an option value
 
-The `getOptionImage()` method is almost the same as `getImage()`, and calls `getImage()` internally. The difference is that the first parameter is `string $optionName`, instead of `int $imageId`. The option name is the name without the default prefix, which will be prepended internally.
+The `getOptionImage()` method is almost the same as `getImage()`, and calls `getImage()` internally. The difference is that the first parameter is `string $optionName`, instead of `int $imageId`. The option name is the name without the default prefix, which will be prepended automatically.
 
 ```php
-// Get a featured image by option name, with default options
+// Get an image URL by option name
 $helpers->getOptionImage('default_image_id');
 
 // Get the image with a different size (default is 'large')
