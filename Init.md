@@ -48,20 +48,6 @@ The vendor URI methods are practically the same, instead they contain the URI of
 \Nerbiz\Wordclass\Init::getVendorUri('appended/to/dir');
 ```
 
-## Autoloading your own classes
-
-`Init` features an autoloader for convenience, so it's easier to use your own classes.  
-There is a 'relative' option, so for example, you have a class 'General' in 'classes/General.php'.  
-With the relative option, the autoloader treats the 'classes' directory as your namespace, and without it, it would look for 'classes/YourNamespace/General.php'.
-
-```php
-// Set your namespace and the path to it
-$init->autoload('YourNamespace', '/path/to/your/classes');
-
-// Relative variant
-$init->autoload('YourNamespace', '/path/to/your/classes', true);
-```
-
 ## Defining some useful constants
 
 `Init` can set some constants, if you need them. They use a prefix, so be sure to decide on that before calling this method. This will set the following constants, in this example using the default 'nw' prefix:
@@ -107,3 +93,21 @@ $init->includeHelperFunctions();
 ```
 
 The helper functions are listed on the [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions) page.
+
+***
+
+# Deprecated method(s)
+
+## Autoloading your own classes
+
+`Init` features an autoloader for convenience, so it's easier to use your own classes.  
+There is a 'relative' option, so for example, you have a class 'General' in 'classes/General.php'.  
+With the relative option, the autoloader treats the 'classes' directory as your namespace, and without it, it would look for 'classes/YourNamespace/General.php'.
+
+```php
+// Set your namespace and the path to it
+$init->autoload('YourNamespace', '/path/to/your/classes');
+
+// Relative variant
+$init->autoload('YourNamespace', '/path/to/your/classes', true);
+```
