@@ -102,3 +102,16 @@ $init->autoload('YourNamespace', '/path/to/your/classes');
 // Relative variant
 $init->autoload('YourNamespace', '/path/to/your/classes', true);
 ```
+
+## Setting the timezone
+
+Use the `setTimezone()` method to set the timezone. The default value is the value set in the general Wordpress settings.
+
+```php
+// These calls do the same
+$init->setTimezone();
+$init->setTimezone('auto');
+
+// Set an explicit timezone
+$init->setTimezone('Europe/Amsterdam');
+```
