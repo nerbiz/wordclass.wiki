@@ -9,6 +9,9 @@ These are all the available input fields:
 ```php
 // The namespace of these input fields is \Nerbiz\Wordclass\InputFields
 
+// Not an input field, but a useful way to add a title and/or description for the fields below it
+new DescriptionText('Title', 'Description for the fields below');
+
 // Example with a description
 new CheckboxField('checkbox_name', 'Checkbox label', 'Checkbox description');
 
