@@ -43,7 +43,7 @@ $theme->addMenus([
 
 ## Removing the 'generator' meta tag
 
-WordPress adds this meta tag to your &lt;head&gt; section:
+WordPress adds this meta tag to your page:
 
 `<meta name="generator" content="WordPress [version]" />`
 
@@ -51,4 +51,15 @@ This is a security issue, because it helps hackers to look for version-specific 
 
 ```php
 $theme->removeGeneratorMeta();
+```
+
+## Removing the versions from asset URLs
+
+WordPress adds its own version and plugin versions to asset URLs, for instance: `wp-embed.min.js?ver=5.6` and `plugin.min.js?ver=1.5.2`. Just like the 'generator' meta tag (see above), this is also a security issue. Use the method below to obscure those version numbers with a hash.
+
+The cache-busting purpose of the `ver=` parameter still works, because the hash stays the same if the version stays the same. The version is just not visible anymore.
+
+```php
+// The method requires a salt for the hashing
+$theme->hashAssetVersions('your-salt-string');
 ```
