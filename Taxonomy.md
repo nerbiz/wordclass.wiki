@@ -78,7 +78,7 @@ $taxonomy->setPostTypes(['post']);
 
 // Using a PostType object (shortened here for brevity)
 $postType = new \Nerbiz\Wordclass\PostType('calender_item');
-$taxonomy->setPostTypes([$postName]);
+$taxonomy->setPostTypes([$postType]);
 // Works the same as
 $taxonomy->setPostTypes(['pfx_calendar_item']);
 
