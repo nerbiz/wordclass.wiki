@@ -29,3 +29,19 @@ Some file types cannot be uploaded by default, because of security reasons, like
 ```php
 $media->addUploadSupport('svg', 'image/svg+xml');
 ```
+
+## Temporarily using a different host for images
+
+When working locally on a website that exists online, you would usually have to download the entire uploads directory as well, in order to see the images locally. The method below allows you to see remote images locally.
+
+The WordPress constant 'WP_ENVIRONMENT_TYPE' is in this method. By default, it only works in 'local' and 'development' environments.
+
+```php
+// Only type the hostname, so no 'https://' in front of it
+// Subdomains are also possible, like 'sub.example.com'
+$media->temporaryImagesHost('example.com');
+
+// You can change the environments in which this method works
+// In this example all environments are used, to show which environments are available
+$media->temporaryImagesHost('example.com', ['local', 'development', 'staging', 'production']);
+```
