@@ -5,7 +5,7 @@ $admin = new \Nerbiz\Wordclass\Admin();
 
 ## Redirecting after a login
 
-Wordpress supports redirecting a user after a successful login, but the `roleRedirects()` method makes it a bit easier. You can specify explicit URLs, or URLs relative to the home URL. A wildcard (*) can be used to redirect a user of any role, but specifically named role-redirect pairs take precedence.
+WordPress supports redirecting a user after a successful login, but the `roleRedirects()` method makes it a bit easier. You can specify explicit URLs, or URLs relative to the home URL. A wildcard (*) can be used to redirect a user of any role, but specifically named role-redirect pairs take precedence.
 
 ```php
 // To an explicit URL
@@ -20,7 +20,7 @@ $admin->roleRedirect('*', 'logged-in/any-role');
 
 ## Changing the footer text
 
-The default admin footer text is 'Thank you for creating with Wordpress', but you can change it with `footerText()` (HTML is supported).
+The default admin footer text is 'Thank you for creating with WordPress', but you can change it with `footerText()` (HTML is supported).
 
 ```php
 // Replace the text
