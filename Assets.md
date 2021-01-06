@@ -50,8 +50,7 @@ This is for the front-end only, the jQuery version in wp-admin and the login pag
 // Remove jQuery
 $assets->removeJquery();
 
-// Replace the jQuery version
-// This implicitly calls removeJquery()
+// Use a different jQuery version, instead of the default
 $assets->jQueryVersion('3.5.1');
 ```
 
