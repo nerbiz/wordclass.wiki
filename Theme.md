@@ -28,6 +28,10 @@ This is a WordPress feature that enables HTML5 for search forms, comment forms, 
 
 ```php
 $theme->enableHtml5Support();
+
+// By default, all HTML5 features are enabled,
+// but you can choose which ones you want
+$theme->enableHtml5Support(['caption', 'comment-form', 'comment-list', 'gallery', 'search-form']);
 ```
 
 ## Adding menus
