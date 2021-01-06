@@ -1,8 +1,7 @@
 Use this class to set change media-related things.
 
-## Creating a Media object
-
 ```php
+// Used in the examples below
 $media = new \Nerbiz\Wordclass\Media();
 ```
 
