@@ -1,4 +1,4 @@
-The Wordpress Settings API can be a bit confusing or overwhelming, and this class aims to make it a lot easier. In previous versions, it used the Settings API, but since v2.0 it creates its own page, for more control.
+The WordPress Settings API can be a bit confusing or overwhelming, and this class aims to make it a lot easier. In previous versions, it used the Settings API, but since v2.0 it creates its own page, for more control.
 
 ## Creating a SettingsPage object
 
@@ -17,7 +17,7 @@ $settingsPage->setPageTitle('General settings');
 
 ## Setting the parent page
 
-To make the settings page a subpage of an existing page, use the `setParentSlug()` method. This can be either the slug of the parent menu item, or a filename of a standard Wordpress admin page.
+To make the settings page a subpage of an existing page, use the `setParentSlug()` method. This can be either the slug of the parent menu item, or a filename of a standard WordPress admin page.
 
 ```php
 // Add the page as a subpage of the normal Settings page
@@ -36,7 +36,7 @@ $settingsPage->setPageSlug('custom-settings-page');
 
 As with the Settings API, the default required capability is 'manage_options', and you can change that to allow non-admins to also be able to work with the settings page. It is also possible to set the capability by role, for when you don't know which capability you need to set.
 
-See the [Wordpress roles and capabilities](https://wordpress.org/support/article/roles-and-capabilities/) for the full list of available capabilities.
+See the [WordPress roles and capabilities](https://wordpress.org/support/article/roles-and-capabilities/) for the full list of available capabilities.
 
 ```php
 // Setting the capability by its name
@@ -52,7 +52,7 @@ $settingsPage->setCapabilityByRole('editor');
 
 The default menu icon is 'dashicons-admin-settings', but you can change that with the `setIcon()` method. This won't have an effect if the settings page is a subpage, because those don't have an icon.
 
-Refer to the [Wordpress dashicons](https://developer.wordpress.org/resource/dashicons) to see which icons are available.
+Refer to the [WordPress dashicons](https://developer.wordpress.org/resource/dashicons) to see which icons are available.
 
 ```php
 $settingsPage->setIcon('dashicons-admin-generic');
@@ -60,7 +60,7 @@ $settingsPage->setIcon('dashicons-admin-generic');
 
 ## Setting the menu position
 
-If this value is not set, it will be whatever Wordpress does by default. Subpages will be added as the last item under the parent menu item by default.
+If this value is not set, it will be whatever WordPress does by default. Subpages will be added as the last item under the parent menu item by default.
 
 ```php
 $settingsPage->setMenuPosition(6);
