@@ -24,7 +24,7 @@ $theme->enableFeaturedImages(['post', $postType]);
 
 ## Enabling HTML5 support
 
-This is a Wordpress feature that enables HTML5 for search forms, comment forms, comment lists, gallery, and caption.
+This is a WordPress feature that enables HTML5 for search forms, comment forms, comment lists, gallery, and caption.
 
 ```php
 $theme->enableHtml5Support();
