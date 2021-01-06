@@ -1,6 +1,6 @@
 ## Creating a slug from a string
 
-This is used internally here and there, but you may find some need for it as well.
+This is used internally, but it may also be useful to you.
 
 ```php
 // test-text
