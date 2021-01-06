@@ -5,7 +5,7 @@ $init = new \Nerbiz\Wordclass\Init();
 
 ## Setting a global prefix
 
-Many things in Wordclass use a prefix, like in option names or post type names. This is to prevent conflicts with existing Wordpress values, or plugins for example. The default prefix is 'nw' ('Nerbiz\Wordclass'), because 'wc' (Wordclass) would be ambiguous with WooCommerce.
+Many things in Wordclass use a prefix, like in option names or post type names. This is to prevent conflicts with existing WordPress values, or plugins for example. The default prefix is 'nw' ('Nerbiz\Wordclass'), because 'wc' (Wordclass) would be ambiguous with WooCommerce.
 
 ```php
 // Set the prefix
@@ -105,7 +105,7 @@ $init->autoload('YourNamespace', '/path/to/your/classes', true);
 
 ## Setting the timezone
 
-Use the `setTimezone()` method to set the timezone. The default value is the value set in the general Wordpress settings.
+Use the `setTimezone()` method to set the timezone. The default value is the value set in the general WordPress settings.
 
 ```php
 // These calls do the same
