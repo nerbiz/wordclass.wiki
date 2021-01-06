@@ -54,3 +54,14 @@ $assets->removeJquery();
 // This implicitly calls removeJquery()
 $assets->jQueryVersion('3.5.1');
 ```
+
+## Removing the versions from asset URLs
+
+WordPress adds its own version and plugin versions to asset URLs, for instance: `wp-embed.min.js?ver=5.6` and `plugin.min.js?ver=1.5.2`. Just like the 'generator' meta tag (see above), this is also a security issue. Use the method below to obscure those version numbers with a hash.
+
+The cache-busting purpose of the `ver=` parameter still works, because the hash stays the same if the version stays the same. The version is just not visible anymore.
+
+```php
+// The method requires a salt for the hashing
+$assets->hashVersionParameters('your-salt-string');
+```
