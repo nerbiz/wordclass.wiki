@@ -1,6 +1,6 @@
 ## Basics
 
-[Getting started](https://github.com/nerbiz/wordclass/wiki)
+[Installation and getting started](https://github.com/nerbiz/wordclass/wiki)
 
 ## Features
 
