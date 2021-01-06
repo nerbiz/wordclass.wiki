@@ -4,7 +4,7 @@ The default encryption key is the SECURE_AUTH_KEY constant from wp-config.php, b
 
 ```php
 // Example for generating an encryption key
-$encryptionKey = base64_encode(openssl_random_pseudo_bytes(32));
+base64_encode(openssl_random_pseudo_bytes(32));
 ```
 
 ```php
