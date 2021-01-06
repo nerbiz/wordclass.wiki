@@ -1,6 +1,6 @@
 Use this class to encrypt and decrypt values, using the 'AES-256-CBC' cipher.
 
-The default encryption key is the SECURE_AUTH_KEY constant from wp-config.php, but **I strongly suggest generating a new encryption key**.
+The default encryption key is the SECURE_AUTH_KEY constant from wp-config.php, but **it's strongly recommended to use a different encryption key**.
 
 ```php
 // Example for generating an encryption key
