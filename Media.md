@@ -34,7 +34,7 @@ $media->addUploadSupport('svg', 'image/svg+xml');
 
 When working locally on a website that exists online, you would usually have to download the entire uploads directory as well, in order to see the images locally. The method below allows you to see remote images locally.
 
-The WordPress constant 'WP_ENVIRONMENT_TYPE' is used in this method. By default, it only works in 'local' and 'development' environments.
+The WordPress constant 'WP_ENVIRONMENT_TYPE' is used by this method, so make sure you also define that constant. By default, it only works in 'local' and 'development' environments.
 
 ```php
 // Only type the hostname, so no 'https://' in front of it
