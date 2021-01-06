@@ -73,8 +73,8 @@ $taxonomy->setLabels([
 If you wish to attach one or more post type to the taxonomy, you can use `setPostTypes()`, using an array of strings and/or [PostType](https://github.com/nerbiz/wordclass/wiki/PostType) objects.
 
 ```php
-// Using a default Wordpress post type
-$postType->setPostTypes(['post']);
+// Using a default WordPress post type
+$taxonomy->setPostTypes(['post']);
 
 // Using a PostType object (shortened here for brevity)
 $postType = new \Nerbiz\Wordclass\PostType('calender_item');
