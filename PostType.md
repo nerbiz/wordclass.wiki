@@ -70,7 +70,7 @@ $postType->setLabels([
 ## Setting the supported features
 
 This decides which features the post type supports, such as a featured image.
-Refer to [the Wordpress developer page](https://developer.wordpress.org/reference/functions/add_post_type_support/) for more information on adding post type features. By default, Wordpress sets this to 'title' and 'editor'.
+Refer to [the WordPress developer page](https://developer.wordpress.org/reference/functions/add_post_type_support/) for more information on adding post type features. By default, WordPress sets this to 'title' and 'editor'.
 
 ```php
 $postType->setSupports(['title', 'editor', 'thumbnail']);
@@ -81,7 +81,7 @@ $postType->setSupports(['title', 'editor', 'thumbnail']);
 If you wish to attach one or more taxonomies to the post type, you can use `setTaxonomies()`, using an array of strings and/or [Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy) objects.
 
 ```php
-// Using a default Wordpress taxonomy
+// Using a default WordPress taxonomy
 $postType->setTaxonomies(['category']);
 
 // Using a Taxonomy object (shortened here for brevity)
