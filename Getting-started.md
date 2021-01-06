@@ -1,4 +1,11 @@
-The [Init class](https://github.com/nerbiz/wordclass/wiki/Init) is the recommended starting point for working with Wordclass.
+## Installation
 
-Have a look at the [example files](https://github.com/nerbiz/wordclass/tree/master/example) to get an idea about how to use Wordclass.  
-Not all functionality is included there, but it should get you started quickly.
+Include this project with [Composer](https://getcomposer.org). You can put it anywhere, but I suggest putting it in your theme directory.
+
+```cli
+composer require nerbiz/wordclass
+```
+
+Setting a [global prefix](https://github.com/nerbiz/wordclass/wiki/Init#setting-a-global-prefix) is strongly recommended as the first thing to do.
+
+Apart from these wiki pages, there are [example files](https://github.com/nerbiz/wordclass/tree/master/example) available, the example `functions.php` provides a good overview of most Wordclass features.
