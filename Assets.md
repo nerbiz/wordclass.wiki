@@ -65,7 +65,7 @@ The cache-busting purpose of the `ver=` parameter still works, because the hash 
 $assets->hashVersionParameters('your-salt-string');
 ```
 
-```cli
-// Example for generating a salt, using the command line
+```sh
+# Example for generating a salt, using the command line
 php -r "echo base64_encode(openssl_random_pseudo_bytes(32)) . PHP_EOL;"
 ```
