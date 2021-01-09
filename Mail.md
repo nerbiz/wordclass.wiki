@@ -4,8 +4,8 @@ This will add the Settings > SMTP Settings page, which contains a tab for settin
 
 The default encryption key is the SECURE_AUTH_KEY constant from wp-config.php, but **it's strongly recommended to use a different encryption key**. Internally, this class uses the [Crypto class](https://github.com/nerbiz/wordclass/wiki/Crypto).
 
-```cli
-// Example for generating an encryption key, using the command line
+```sh
+# Example for generating an encryption key, using the command line
 php -r "echo base64_encode(openssl_random_pseudo_bytes(32)) . PHP_EOL;"
 ```
 
