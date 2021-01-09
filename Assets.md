@@ -61,9 +61,11 @@ WordPress adds its own version and plugin versions to asset URLs, for instance: 
 The cache-busting purpose of the `ver=` parameter still works, because the hash stays the same if the version stays the same. The version is just not visible anymore.
 
 ```php
-// Example for generating an encryption key
-base64_encode(openssl_random_pseudo_bytes(32));
-
 // The method requires a salt for the hashing
 $assets->hashVersionParameters('your-salt-string');
+```
+
+```cli
+// Example for generating a salt, using the command line
+php -r "echo base64_encode(openssl_random_pseudo_bytes(32)) . PHP_EOL;"
 ```
