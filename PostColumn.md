@@ -2,7 +2,7 @@ This class is used for [PostColumnsEditor](https://github.com/nerbiz/wordclass/w
 
 ## Creating a PostColumn object
 
-The constructor of `PostColumn` takes the ID and title of a column. The ID is for internal use, and the titel shows at the top of the column.
+The constructor of `PostColumn` takes the ID and title of a column. The ID is for internal use, and the title shows at the top of the column.
 
 ```php
 $startDateColumn = (new PostColumn('start_date', 'Start date'))
