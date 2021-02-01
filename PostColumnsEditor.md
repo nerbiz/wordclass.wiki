@@ -23,6 +23,7 @@ The constructor only takes a post type ID, and doesn't add a prefix (from [Init]
 
 ```php
 // This example will edit the columns of a Calender item post type
+// (Assuming the global prefix is 'pfx' here)
 $postColumnsEditor = new PostColumnsEditor('pfx_calendar_item');
 ```
 
