@@ -5,7 +5,7 @@ This class is used for [PostColumnsEditor](https://github.com/nerbiz/wordclass/w
 The constructor of `PostColumn` takes the ID and title of a column. The ID is the name/identifier of the column, and the title shows at the top of the column.
 
 ```php
-$startDateColumn = (new PostColumn('start_date', 'Start date'));
+$startDateColumn = new PostColumn('start_date', 'Start date');
 ```
 
 ## Making the column sortable
