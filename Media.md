@@ -21,12 +21,22 @@ To add an image size to WordPress, use the `addImageSize()` method, which takes 
 $media->addImageSize('card', 'Card', 500, 500, false);
 ```
 
-## Adding upload support for file types
+## Adding upload support for SVG files
 
-Some file types cannot be uploaded by default, because of security reasons, like SVG files. To allow uploading such files, use the `addUploadSupport()` method. It requires a name, and a mime-type.
+*Please note: SVG files can be a security risk, but this method doesn't protect against vulnerabilities.*
+
+SVG files can't be uploaded by default, use this method to enable support for those files.
 
 ```php
-$media->addUploadSupport('svg', 'image/svg+xml');
+$media->addSvgSupport();
+```
+
+## Adding upload support for other file types
+
+Some file types cannot be uploaded by default. To allow uploading such files, use the `addUploadSupport()` method. It requires an extension, and a mime-type. BMP files are probably supported already, this example is just for illustrating.
+
+```php
+$media->addUploadSupport('bmp', 'image/bmp');
 ```
 
 ## Temporarily using a different host for media

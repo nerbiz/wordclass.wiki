@@ -2,7 +2,7 @@ These classes are used by [SettingsPageSection](https://github.com/nerbiz/wordcl
 
 ## Basic structure
 
-All input field classes extend `AbstractInputField`. The constructor takes the field name, title (label) and optionally a description, though some input fields have a different constructor, as shown in the examples below. If a description is set, it will be placed under the input field.
+All input field classes extend `AbstractInputField`. The constructor takes the field name, label and optionally a description, though some input fields have a different constructor, as shown in the examples below. If a description is set, it will be placed under the input field.
 
 These are all the available input fields:
 
@@ -25,6 +25,13 @@ new PasswordInputField('password_name', 'Password label');
 // A post selector, the extra parameter takes an array of post types
 // The saved option will contain the ID of the chosen post
 new PostInputField('post_name', 'Post label', null, ['page', 'post']);
+
+// The radio buttons input field takes an extra parameter,
+// containing the radio buttons in value:label pairs
+new RadioButtonsInputField('choice_name', 'Choice label', null, [
+    'option-1' => 'Option 1',
+    'option-2' => 'Option 2',
+]);
 
 new TextareaInputField('textarea_name', 'Textarea label');
 

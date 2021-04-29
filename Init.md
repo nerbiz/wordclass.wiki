@@ -80,38 +80,3 @@ $init->includeHelperFunctions();
 ```
 
 The helper functions are listed on the [Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions) page.
-
-***
-
-# Deprecated method(s)
-
-Don't rely on these methods, as they will be deleted in a later version.
-
-## Autoloading your own classes
-
-**Deprecated because:** this way of autoloading is redundant, use the [Composer autoload feature](https://getcomposer.org/doc/04-schema.md#psr-4) instead.
-
-`Init` features an autoloader for convenience, so it's easier to use your own classes.  
-There is a 'relative' option, so for example, you have a class 'General' in 'classes/General.php'.  
-With the relative option, the autoloader treats the 'classes' directory as your namespace, and without it, it would look for 'classes/YourNamespace/General.php'.
-
-```php
-// Set your namespace and the path to it
-$init->autoload('YourNamespace', '/path/to/your/classes');
-
-// Relative variant
-$init->autoload('YourNamespace', '/path/to/your/classes', true);
-```
-
-## Setting the timezone
-
-Use the `setTimezone()` method to set the timezone. The default value is the value set in the general WordPress settings.
-
-```php
-// These calls do the same
-$init->setTimezone();
-$init->setTimezone('auto');
-
-// Set an explicit timezone
-$init->setTimezone('Europe/Amsterdam');
-```

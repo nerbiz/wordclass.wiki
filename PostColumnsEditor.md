@@ -22,9 +22,14 @@ PostColumnsEditor::addOrderByMethod(
 The constructor only takes a post type ID, and doesn't add a prefix (from [Init](https://github.com/nerbiz/wordclass/wiki/Init)), because not all post types have that prefix, like the built-in post types.
 
 ```php
+// Shortened for brevity
+$cptCalendarItem = new \Nerbiz\Wordclass\PostType('calendar_item');
+
 // This example will edit the columns of a Calender item post type
-// (Assuming the global prefix is 'pfx' here)
-$postColumnsEditor = new PostColumnsEditor('pfx_calendar_item');
+$postColumnsEditor = new PostColumnsEditor([$cptCalendarItem]);
+
+// Multiple post types can be adjusted at the same time
+$postColumnsEditor = new PostColumnsEditor(['post', 'page', $cptCalendarItem]);
 ```
 
 ## Adding a column
@@ -35,6 +40,13 @@ In order to add a column, you first need to create a [PostColumn](https://github
 $startDateColumn = new PostColumn('start_date', 'Start date');
 
 $postColumnsEditor->addColumn($startDateColumn);
+```
+
+## Moving a column
+
+Use the `moveColumn()` method to move a column to the right of another column. The 'cb' column is the checkboxes column, so in this example, the 'date' column is the first column next to the checkboxes.
+```php
+$postColumnsEditor->moveColumn('date', 'cb');
 ```
 
 ## Removing a column

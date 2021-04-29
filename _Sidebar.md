@@ -26,8 +26,6 @@
 
 [Pages](https://github.com/nerbiz/wordclass/wiki/Pages)
 
-[Plugins](https://github.com/nerbiz/wordclass/wiki/Plugins)
-
 [Pool](https://github.com/nerbiz/wordclass/wiki/Pool)
 
 [PostColumnsEditor](https://github.com/nerbiz/wordclass/wiki/PostColumnsEditor)

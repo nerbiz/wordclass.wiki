@@ -6,7 +6,7 @@ Here is an example of registering a post type for calendar items. Below that, ev
 $postType = (new \Nerbiz\Wordclass\PostType('calendar_item'))
     ->setSingularName('Calendar item')
     ->setPluralName('Calendar items')
-    ->setSupports(['title', 'editor', 'thumbnail'])
+    ->setFeatures(['title', 'editor', 'thumbnail'])
     ->setArguments([
         'public' => true,
         'publicly_queryable' => true,
@@ -73,7 +73,7 @@ This decides which features the post type supports, such as a featured image.
 Refer to [the WordPress developer page](https://developer.wordpress.org/reference/functions/add_post_type_support/) for more information on adding post type features. By default, WordPress sets this to 'title' and 'editor'.
 
 ```php
-$postType->setSupports(['title', 'editor', 'thumbnail']);
+$postType->setFeatures(['title', 'editor', 'thumbnail']);
 ```
 
 ## Setting taxonomies

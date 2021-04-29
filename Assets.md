@@ -39,21 +39,6 @@ $assets->addLoginCss(...);
 $assets->addLoginJs(...);
 ```
 
-## Remove / replace jQuery
-
-By default, you can include jQuery with the 'jquery' handle provided by WordPress: `wp_enqueue_script('jquery');`. At the time of writing, the version used by WordPress is 1.12.4, and the most recent is 3.5.1.  
-If you would like to decide which version to include, and/or replace the version that is included already, you can use `jQueryVersion()`. It deregisters the 'jquery' handle, and replaces it with a custom one.
-
-This is for the front-end only, the jQuery version in wp-admin and the login page is unchanged.
-
-```php
-// Remove jQuery
-$assets->removeJquery();
-
-// Use a different jQuery version, instead of the default
-$assets->jQueryVersion('3.5.1');
-```
-
 ## Removing the versions from asset URLs
 
 WordPress adds its own version and plugin versions to asset URLs, for instance: `wp-embed.min.js?ver=5.6` and `plugin.min.js?ver=1.5.2`. Just like the 'generator' meta tag (see above), this is also a security issue. Use the method below to obscure those version numbers with a hash.

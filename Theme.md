@@ -1,10 +1,7 @@
 Use this class to set general theme-related settings.
 
-## Creating a Theme object
-
-The Theme class doesn't have a constructor.
-
 ```php
+// Used in the examples below
 $theme = new \Nerbiz\Wordclass\Theme();
 ```
 
