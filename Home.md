@@ -8,6 +8,10 @@ composer require nerbiz/wordclass
 
 ## Getting started
 
-Setting a global prefix with the [Init class](https://github.com/nerbiz/wordclass/wiki/Init) is strongly recommended as the first thing to do.
+A global prefix is used for options, post types, IDs and more. It is therefore strongly recommended to first set this prefix using the [Init class](https://github.com/nerbiz/wordclass/wiki/Init). Because if you change it later, there are still stored values using the old prefix. The default value is 'nw'.
+
+```php
+\Nerbiz\Wordclass\Init::setPrefix('xyz');
+```
 
 Apart from these wiki pages, there are [example files](https://github.com/nerbiz/wordclass/tree/master/example) available, the example `functions.php` provides a good overview of most Wordclass features.
