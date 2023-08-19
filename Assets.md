@@ -38,19 +38,3 @@ $assets->addAdminJs(...);
 $assets->addLoginCss(...);
 $assets->addLoginJs(...);
 ```
-
-## Removing the versions from asset URLs
-
-WordPress adds its own version and plugin versions to asset URLs, for instance: `wp-embed.min.js?ver=5.6` and `plugin.min.js?ver=1.5.2`. This is a security issue. Use the method below to obscure those version numbers with a hash.
-
-The cache-busting purpose of the `ver=` parameter still works, because the hash stays the same if the version stays the same. The version is just not visible anymore.
-
-```sh
-# Example for generating a salt, using the command line
-php -r "echo base64_encode(openssl_random_pseudo_bytes(32)) . PHP_EOL;"
-```
-
-```php
-// The method requires a salt for the hashing
-$assets->hashVersionParameters('62Yvf/E0WB6RU1C2P5XZptpyIdTDleb69FIAO4TB9R4=');
-```
