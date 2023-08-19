@@ -4,58 +4,39 @@
 
 ## Features
 
-[Admin](https://github.com/nerbiz/wordclass/wiki/Admin)
+* [Admin](https://github.com/nerbiz/wordclass/wiki/Admin)
 
-[Assets](https://github.com/nerbiz/wordclass/wiki/Assets)
+* [Assets](https://github.com/nerbiz/wordclass/wiki/Assets)
+  * [WebpackAssets](https://github.com/nerbiz/wordclass/wiki/WebpackAssets)
+  * [ViteAssets](https://github.com/nerbiz/wordclass/wiki/ViteAssets)
 
-[Crypto](https://github.com/nerbiz/wordclass/wiki/Crypto)
+* [Encrypter](https://github.com/nerbiz/wordclass/wiki/Encrypter)
 
-[Editor](https://github.com/nerbiz/wordclass/wiki/Editor)
+* [Helpers](https://github.com/nerbiz/wordclass/wiki/Helpers)
 
-[Fixes](https://github.com/nerbiz/wordclass/wiki/Fixes)
+* [Init](https://github.com/nerbiz/wordclass/wiki/Init)
 
-[Helpers](https://github.com/nerbiz/wordclass/wiki/Helpers)
+* [Mail](https://github.com/nerbiz/wordclass/wiki/Mail)
 
-[Init](https://github.com/nerbiz/wordclass/wiki/Init)
+* [Media](https://github.com/nerbiz/wordclass/wiki/Media)
 
-[Mail](https://github.com/nerbiz/wordclass/wiki/Mail)
+* [Options](https://github.com/nerbiz/wordclass/wiki/Options)
 
-[Media](https://github.com/nerbiz/wordclass/wiki/Media)
+* [Pages](https://github.com/nerbiz/wordclass/wiki/Pages)
 
-[Options](https://github.com/nerbiz/wordclass/wiki/Options)
+* [Pool](https://github.com/nerbiz/wordclass/wiki/Pool)
 
-[Pages](https://github.com/nerbiz/wordclass/wiki/Pages)
+* [PostColumnsEditor](https://github.com/nerbiz/wordclass/wiki/PostColumnsEditor)
+  * [PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn)
 
-[Pool](https://github.com/nerbiz/wordclass/wiki/Pool)
+* [PostType](https://github.com/nerbiz/wordclass/wiki/PostType)
 
-[PostColumnsEditor](https://github.com/nerbiz/wordclass/wiki/PostColumnsEditor)
+* [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
+  * [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection)
+    * [InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields)
 
-[PostType](https://github.com/nerbiz/wordclass/wiki/PostType)
+* [Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy)
 
-[SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
+* [Theme](https://github.com/nerbiz/wordclass/wiki/Theme)
 
-[Taxonomy](https://github.com/nerbiz/wordclass/wiki/Taxonomy)
-
-[Theme](https://github.com/nerbiz/wordclass/wiki/Theme)
-
-[Utilities](https://github.com/nerbiz/wordclass/wiki/Utilities)
-
-[Webpack](https://github.com/nerbiz/wordclass/wiki/Webpack)
-
-[Yoast](https://github.com/nerbiz/wordclass/wiki/Yoast)
-
-## Helper functions
-
-[Helper functions](https://github.com/nerbiz/wordclass/wiki/Helper-functions)
-
-#### Used by PostColumnsEditor
-
-[PostColumn](https://github.com/nerbiz/wordclass/wiki/PostColumn)
-
-#### Used by SettingsPage
-
-[SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection)
-
-#### Used by SettingsPageSection
-
-[InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields)
+* [Utilities](https://github.com/nerbiz/wordclass/wiki/Utilities)
