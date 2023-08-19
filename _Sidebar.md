@@ -31,6 +31,8 @@
 
 * [PostType](https://github.com/nerbiz/wordclass/wiki/PostType)
 
+* [Security](https://github.com/nerbiz/wordclass/wiki/Security)
+
 * [SettingsPage](https://github.com/nerbiz/wordclass/wiki/SettingsPage)
   * [SettingsPageSection](https://github.com/nerbiz/wordclass/wiki/SettingsPageSection)
     * [InputFields](https://github.com/nerbiz/wordclass/wiki/InputFields)
