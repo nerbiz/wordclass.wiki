@@ -1,8 +1,5 @@
 ## Add CSS or JavaScript files
 
-There are several methods for adding assets, to either your theme, admin pages or the login page.  
-The short way is to add handle:URI pairs, but instead of providing just the URI, the usual WordPress options are also supported.
-
 ```php
 use Nerbiz\Wordclass\Assets();
 
@@ -11,7 +8,7 @@ $assets = new Assets();
 // Short way
 $assets->addThemeCss('theme', 'dist/theme.css');
 
-// More elaborate way
+// More elaborate way, with usual WordPress options
 $assets->addThemeCss('another', [
     'uri'   => 'dist/another.css',
     'deps'  => [],
